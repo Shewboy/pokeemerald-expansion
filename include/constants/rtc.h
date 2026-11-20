@@ -93,17 +93,17 @@
     #define NIGHT_HOUR_BEGIN   20
     #define NIGHT_HOUR_END     6
 #elif OW_TIMES_OF_DAY == CUSTOM
-    #define MORNING_HOUR_BEGIN 5
-    #define MORNING_HOUR_END   9
+    #define MORNING_HOUR_BEGIN 6
+    #define MORNING_HOUR_END   10
 
-    #define DAY_HOUR_BEGIN     9
-    #define DAY_HOUR_END       17
+    #define DAY_HOUR_BEGIN     10
+    #define DAY_HOUR_END       16
 
-    #define EVENING_HOUR_BEGIN 17
+    #define EVENING_HOUR_BEGIN 16
     #define EVENING_HOUR_END   20
 
     #define NIGHT_HOUR_BEGIN   20
-    #define NIGHT_HOUR_END     5
+    #define NIGHT_HOUR_END     6
 #endif
 
 // TIMES_OF_DAY_COUNT must be last or things will break

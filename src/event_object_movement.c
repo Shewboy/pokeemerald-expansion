@@ -2847,6 +2847,18 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
         sprite->subpriority = 0xFF;
         sprite->oam.objMode = ST_OAM_OBJ_BLEND;
         break;
+    case LIGHT_TYPE_PC_OH_SIGN:
+        sprite->centerToCornerVecX = -(0 >> 1);
+        sprite->centerToCornerVecY = -(0 >> 1);
+        sprite->oam.priority = 2;
+        sprite->subpriority = 0xFF;
+        break;
+    case LIGHT_TYPE_MART_OH_SIGN:
+        sprite->centerToCornerVecX = -(0 >> 1);
+        sprite->centerToCornerVecY = -(0 >> 1);
+        sprite->oam.priority = 2;
+        sprite->subpriority = 0xFF;
+        break;
     }
 }
 
