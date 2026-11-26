@@ -554,10 +554,29 @@ static void PickWildMonStatus(enum WildPokemonArea area)
     u16 species = GetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_SPECIES);
     u32 status;
 
-    if (species == SPECIES_SKWOVET && GetTimeOfDay() == TIME_NIGHT && area == WILD_AREA_HEADBUTT)
-    {
-        status = STATUS1_SLEEP;
-        SetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_STATUS, &status);
+    if (area == WILD_AREA_HEADBUTT) {
+        switch (GetTimeOfDay()) {
+            case TIME_MORNING:
+            case TIME_DAY:
+            case TIME_EVENING:
+                switch (species) {
+                    case SPECIES_HOOTHOOT:
+                        status = STATUS1_SLEEP_TURN(1 + Random() % 3);
+                        SetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_STATUS, &status);
+                        break;
+                }
+                break;
+            case TIME_NIGHT:
+                switch (species) {
+                    case SPECIES_SKWOVET:
+                        status = STATUS1_SLEEP_TURN(1 + Random() % 3);
+                        SetMonData(&gParties[B_TRAINER_OPPONENT_A][0], MON_DATA_STATUS, &status);
+                        break;
+                }
+                break;
+            default:
+                break;
+        }
     }
 }
 
