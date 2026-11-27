@@ -2382,6 +2382,25 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_MaxLure,
     },
 
+    [ITEM_SIMPLE_LURE] =
+    {
+        .name = ITEM_NAME("Simple Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Normal-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_NORMAL,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_Lure,
+    },
+
     [ITEM_ESCAPE_ROPE] =
     {
         .name = ITEM_NAME("Escape Rope"),

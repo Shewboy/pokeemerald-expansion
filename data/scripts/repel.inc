@@ -19,6 +19,10 @@ EventScript_BufferSprayName_2:
 	bufferitemname STR_VAR_1, ITEM_REPEL
 	goto EventScript_BufferSprayName_1
 
+EventScript_TypeLureWoreOff::
+	lock
+	call EventScript_TypeLureWoreOffMessage
+	return
 
 EventScript_SprayWoreOff::
 	lock
@@ -41,6 +45,11 @@ EventScript_HandleMultipleSprays::
 
 EventScript_SprayWoreOffMessage::
 	msgbox Text_SprayWoreOff, MSGBOX_SIGN
+	releaseall
+	end
+
+EventScript_TypeLureWoreOffMessage::
+	msgbox Text_TypeLureWoreOff, MSGBOX_SIGN
 	releaseall
 	end
 
@@ -135,6 +144,9 @@ EventScript_UseSpray::
 	msgbox Text_SprayWoreOffUseX, MSGBOX_SIGN
 	return
 
+
+Text_TypeLureWoreOff::
+	.string "The lure's effect wore off…$"
 
 Text_SprayWoreOff::
 	.string "{STR_VAR_1}'s effect wore off…$"
