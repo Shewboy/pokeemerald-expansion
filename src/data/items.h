@@ -2382,25 +2382,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_MaxLure,
     },
 
-    [ITEM_SIMPLE_LURE] =
-    {
-        .name = ITEM_NAME("Simple Lure"),
-        .price = 400,
-        .holdEffectParam = 200,
-        .description = COMPOUND_STRING(
-            "Makes Normal-type\n"
-            "Pokémon more likely\n"
-            "to appear."),
-        .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_FIELD_USE,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
-        .secondaryId = TYPE_NORMAL,
-        .flingPower = 30,
-        .iconPic = gItemIcon_Lure,
-        .iconPalette = gItemIconPalette_Lure,
-    },
-
     [ITEM_ESCAPE_ROPE] =
     {
         .name = ITEM_NAME("Escape Rope"),
@@ -15850,6 +15831,349 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .iconPic = gItemIcon_PokeshiDoll,
         .iconPalette = gItemIconPalette_PokeshiDoll,
+    },
+
+// Type Lures
+    [ITEM_FRESH_LURE] =
+    {
+        .name = ITEM_NAME("Fresh Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Normal-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_NORMAL,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_FreshLure,
+    },
+
+    [ITEM_FLORAL_LURE] =
+    {
+        .name = ITEM_NAME("Floral Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Bug-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_BUG,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_FloralLure,
+    },
+
+    [ITEM_PUTRID_LURE] =
+    {
+        .name = ITEM_NAME("Putrid Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Poison-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_POISON,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_PutridLure,
+    },
+
+    [ITEM_METALLIC_LURE] =
+    {
+        .name = ITEM_NAME("Metallic Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Steel-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_STEEL,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_MetallicLure,
+    },
+
+    [ITEM_LOAMY_LURE] =
+    {
+        .name = ITEM_NAME("Loamy Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Ground-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_GROUND,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_LoamyLure,
+    },
+
+    [ITEM_ROSY_LURE] =
+    {
+        .name = ITEM_NAME("Rosy Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Fairy-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_FAIRY,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_RosyLure,
+    },
+
+    [ITEM_SMOKY_LURE] =
+    {
+        .name = ITEM_NAME("Smoky Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Fire-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_FIRE,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_SmokyLure,
+    },
+
+    [ITEM_DAMP_LURE] =
+    {
+        .name = ITEM_NAME("Damp Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Water-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_WATER,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_DampLure,
+    },
+
+    [ITEM_HERBAL_LURE] =
+    {
+        .name = ITEM_NAME("Herbal Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Grass-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_GRASS,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_HerbalLure,
+    },
+
+    [ITEM_OZONIC_LURE] =
+    {
+        .name = ITEM_NAME("Ozonic Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Electric-\n"
+            "type Pokémon more\n"
+            "likely to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_ELECTRIC,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_OzonicLure,
+    },
+
+    [ITEM_AIRY_LURE] =
+    {
+        .name = ITEM_NAME("Airy Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Flying-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_FLYING,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_AiryLure,
+    },
+
+    [ITEM_MUSTY_LURE] =
+    {
+        .name = ITEM_NAME("Musty Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Ghost-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_GHOST,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_MustyLure,
+    },
+
+    [ITEM_CHALKY_LURE] =
+    {
+        .name = ITEM_NAME("Chalky Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Fighting-\n"
+            "type Pokémon more\n"
+            "likely to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_FIGHTING,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_ChalkyLure,
+    },
+
+    [ITEM_STONY_LURE] =
+    {
+        .name = ITEM_NAME("Stony Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Rock-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_ROCK,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_StonyLure,
+    },
+
+    [ITEM_BALMY_LURE] =
+    {
+        .name = ITEM_NAME("Balmy Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Psychic-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_PSYCHIC,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_BalmyLure,
+    },
+
+    [ITEM_CRISP_LURE] =
+    {
+        .name = ITEM_NAME("Crisp Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Ice-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_ICE,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_CrispLure,
+    },
+
+    [ITEM_SULPHUROUS_LURE] =
+    {
+        .name = ITEM_NAME("Sulphurous Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Dragon-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_DRAGON,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_SulphurousLure,
+    },
+
+    [ITEM_STALE_LURE] =
+    {
+        .name = ITEM_NAME("Stale Lure"),
+        .price = 400,
+        .holdEffectParam = 200,
+        .description = COMPOUND_STRING(
+            "Makes Dark-type\n"
+            "Pokémon more likely\n"
+            "to appear."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
+        .secondaryId = TYPE_DARK,
+        .flingPower = 30,
+        .iconPic = gItemIcon_Lure,
+        .iconPalette = gItemIconPalette_StaleLure,
     },
 };
 
