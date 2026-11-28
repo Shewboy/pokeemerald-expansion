@@ -209,11 +209,26 @@ u32 ChooseWildMonIndex_Land(void)
     else
         wildMonIndex = 11;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
-        swap = TRUE;
-
-    if (swap)
-        wildMonIndex = 11 - wildMonIndex;
+    if (LURE_STEP_COUNT != 0)
+    {
+        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        {
+            case ITEM_LURE:
+                if (RandomChance(RNG_NONE, 10, 100))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 5, 5, 1, 1, 1, 1);
+                break;
+            case ITEM_SUPER_LURE:
+                if (RandomChance(RNG_NONE, 20, 100))    
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 1, 1, 1, 1, 1, 1);
+                break;
+            case ITEM_MAX_LURE:
+                if (RandomChance(RNG_NONE, 50, 100))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 1, 1, 3, 3, 3, 3);
+                break;
+            default:
+                break;
+        }
+    }
 
     return wildMonIndex;
 }
@@ -254,7 +269,7 @@ u32 ChooseWildMonIndex_Water(void)
         swap = TRUE;
 
     if (swap)
-        wildMonIndex = 4 - wildMonIndex;
+        wildMonIndex = 11 - wildMonIndex;
 
     return wildMonIndex;
 }
@@ -622,6 +637,8 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         wildMonIndex = ChooseWildMonIndex_Land();
         break;
     case WILD_AREA_LONG_GRASS:
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+            break;
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, LONG_GRASS_WILD_COUNT))
             break;
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, LONG_GRASS_WILD_COUNT))
@@ -638,6 +655,8 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         wildMonIndex = ChooseWildMonIndex_LongGrass();
         break;
     case WILD_AREA_WATER:
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, WATER_WILD_COUNT))
+            break;
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, WATER_WILD_COUNT))
             break;
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, WATER_WILD_COUNT))
