@@ -181,7 +181,6 @@ static void FeebasSeedRng(u16 seed)
 u32 ChooseWildMonIndex_Land(void)
 {
     u8 wildMonIndex = 0;
-    bool8 swap = FALSE;
     u8 rand = Random() % ENCOUNTER_CHANCE_LAND_MONS_TOTAL;
 
     if (rand < ENCOUNTER_CHANCE_LAND_MONS_SLOT_0)
@@ -214,16 +213,16 @@ u32 ChooseWildMonIndex_Land(void)
         switch (VarGet(VAR_LAST_REPEL_LURE_USED))
         {
             case ITEM_LURE:
-                if (RandomChance(RNG_NONE, 10, 100))
-                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 5, 5, 1, 1, 1, 1);
+                if (RandomChance(RNG_NONE, 1, 5))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 30, 30, 14, 14, 6, 6);
                 break;
             case ITEM_SUPER_LURE:
-                if (RandomChance(RNG_NONE, 20, 100))    
-                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 1, 1, 1, 1, 1, 1);
+                if (RandomChance(RNG_NONE, 1, 2))    
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 23, 23, 20, 20, 7, 7);
                 break;
             case ITEM_MAX_LURE:
-                if (RandomChance(RNG_NONE, 50, 100))
-                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 1, 1, 3, 3, 3, 3);
+                if (RandomChance(RNG_NONE, 29, 40))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 23, 23, 16, 16, 11, 11);
                 break;
             default:
                 break;
@@ -237,7 +236,6 @@ u32 ChooseWildMonIndex_Land(void)
 u32 ChooseWildMonIndex_Water(void)
 {
     u32 wildMonIndex = 0;
-    bool8 swap = FALSE;
     u8 rand = Random() % ENCOUNTER_CHANCE_WATER_MONS_TOTAL;
 
     if (rand < ENCOUNTER_CHANCE_WATER_MONS_SLOT_0)
@@ -265,11 +263,26 @@ u32 ChooseWildMonIndex_Water(void)
     else
         wildMonIndex = 11;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
-        swap = TRUE;
-
-    if (swap)
-        wildMonIndex = 11 - wildMonIndex;
+    if (LURE_STEP_COUNT != 0)
+    {
+        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        {
+            case ITEM_LURE:
+                if (RandomChance(RNG_NONE, 1, 5))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 30, 30, 14, 14, 6, 6);
+                break;
+            case ITEM_SUPER_LURE:
+                if (RandomChance(RNG_NONE, 1, 2))    
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 23, 23, 20, 20, 7, 7);
+                break;
+            case ITEM_MAX_LURE:
+                if (RandomChance(RNG_NONE, 29, 40))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 23, 23, 16, 16, 11, 11);
+                break;
+            default:
+                break;
+        }
+    }
 
     return wildMonIndex;
 }
@@ -388,7 +401,6 @@ u32 ChooseWildMonIndex_Headbutt(void)
 u32 ChooseWildMonIndex_LongGrass(void)
 {
     u8 wildMonIndex = 0;
-    bool8 swap = FALSE;
     u8 rand = Random() % ENCOUNTER_CHANCE_LONG_GRASS_MONS_TOTAL;
 
     if (rand < ENCOUNTER_CHANCE_LONG_GRASS_MONS_SLOT_0)
@@ -416,11 +428,26 @@ u32 ChooseWildMonIndex_LongGrass(void)
     else
         wildMonIndex = 11;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
-        swap = TRUE;
-
-    if (swap)
-        wildMonIndex = 11 - wildMonIndex;
+    if (LURE_STEP_COUNT != 0)
+    {
+        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        {
+            case ITEM_LURE:
+                if (RandomChance(RNG_NONE, 1, 5))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 30, 30, 14, 14, 6, 6);
+                break;
+            case ITEM_SUPER_LURE:
+                if (RandomChance(RNG_NONE, 1, 2))    
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 23, 23, 20, 20, 7, 7);
+                break;
+            case ITEM_MAX_LURE:
+                if (RandomChance(RNG_NONE, 29, 40))
+                    wildMonIndex = 6 + RandomWeighted(RNG_NONE, 23, 23, 16, 16, 11, 11);
+                break;
+            default:
+                break;
+        }
+    }
 
     return wildMonIndex;
 }
@@ -673,12 +700,20 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         wildMonIndex = ChooseWildMonIndex_Water();
         break;
     case WILD_AREA_ROCKS:
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, ROCK_WILD_COUNT))
+            break;
+        
         wildMonIndex = ChooseWildMonIndex_Rocks();
         break;
     case WILD_AREA_HEADBUTT:
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, HEADBUTT_WILD_COUNT))
+            break;    
+    
         wildMonIndex = ChooseWildMonIndex_Headbutt();
         break;
     case WILD_AREA_FISHING:
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, FISH_WILD_COUNT))
+            break;
     case WILD_AREA_HIDDEN:
     default:
     }
@@ -1385,11 +1420,17 @@ static u8 GetMaxLevelOfSpeciesInWildTable(const struct WildPokemon *wildMon, enu
     case WILD_AREA_LAND:
         numMon = LAND_WILD_COUNT;
         break;
+    case WILD_AREA_LONG_GRASS:
+        numMon = LONG_GRASS_WILD_COUNT;
+        break;
     case WILD_AREA_WATER:
         numMon = WATER_WILD_COUNT;
         break;
     case WILD_AREA_ROCKS:
         numMon = ROCK_WILD_COUNT;
+        break;
+    case WILD_AREA_HEADBUTT:
+        numMon = HEADBUTT_WILD_COUNT;
         break;
     default:
     case WILD_AREA_FISHING:

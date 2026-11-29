@@ -16175,25 +16175,6 @@ const struct ItemInfo gItemsInfo[] =
         .iconPic = gItemIcon_Lure,
         .iconPalette = gItemIconPalette_StaleLure,
     },
-
-    [ITEM_INTOXICATING_LURE] =
-    {
-        .name = ITEM_NAME("Intoxicating Lure"),
-        .price = 900,
-        .holdEffectParam = 200,
-        .description = COMPOUND_STRING(
-            "Makes rare Pokémon\n"
-            "more likely to\n"
-            "appear."),
-        .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_FIELD_USE,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_TypeLure,
-        .secondaryId = 0,
-        .flingPower = 30,
-        .iconPic = gItemIcon_Lure,
-        .iconPalette = gItemIconPalette_IntoxicatingLure,
-    },
 };
 
 #undef ITEM_NAME
