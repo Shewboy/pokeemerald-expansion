@@ -305,11 +305,26 @@ u32 ChooseWildMonIndex_Rocks(void)
     else
         wildMonIndex = 4;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
-        swap = TRUE;
-
-    if (swap)
-        wildMonIndex = 4 - wildMonIndex;
+     if (LURE_STEP_COUNT != 0)
+    {
+        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        {
+            case ITEM_LURE:
+                if (RandomChance(RNG_NONE, 1, 5))
+                    wildMonIndex = 2 + RandomWeighted(RNG_NONE, 61, 27, 12);
+                break;
+            case ITEM_SUPER_LURE:
+                if (RandomChance(RNG_NONE, 1, 2))    
+                    wildMonIndex = 2 + RandomWeighted(RNG_NONE, 91, 80, 29);
+                break;
+            case ITEM_MAX_LURE:
+                if (RandomChance(RNG_NONE, 29, 40))
+                    wildMonIndex = 2 + RandomWeighted(RNG_NONE, 45, 32, 23);
+                break;
+            default:
+                break;
+        }
+    }
 
     return wildMonIndex;
 }
@@ -388,11 +403,26 @@ u32 ChooseWildMonIndex_Headbutt(void)
     else
         wildMonIndex = 4;
 
-    if (LURE_STEP_COUNT != 0 && (Random() % 10 < 2))
-        swap = TRUE;
-
-    if (swap)
-        wildMonIndex = 4 - wildMonIndex;
+    if (LURE_STEP_COUNT != 0)
+    {
+        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        {
+            case ITEM_LURE:
+                if (RandomChance(RNG_NONE, 1, 5))
+                    wildMonIndex = 2 + RandomWeighted(RNG_NONE, 61, 27, 12);
+                break;
+            case ITEM_SUPER_LURE:
+                if (RandomChance(RNG_NONE, 1, 2))    
+                    wildMonIndex = 2 + RandomWeighted(RNG_NONE, 91, 80, 29);
+                break;
+            case ITEM_MAX_LURE:
+                if (RandomChance(RNG_NONE, 29, 40))
+                    wildMonIndex = 2 + RandomWeighted(RNG_NONE, 45, 32, 23);
+                break;
+            default:
+                break;
+        }
+    }
 
     return wildMonIndex;
 }
