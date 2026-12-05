@@ -40,8 +40,16 @@ const struct SpriteFrameImage gFieldEffectObjectPicTable_MartLight[] = {
     obj_frame_tiles(gFieldEffectObjectPic_MartLight),
 };
 
-const struct SpriteFrameImage gFieldEffectObjectPicTable_PCMartOHLight[] = {
-    obj_frame_tiles(gFieldEffectObjectPic_PCMartOHLight),
+const struct SpriteFrameImage gFieldEffectObjectPicTable_PCOHLight[] = {
+    obj_frame_tiles(gFieldEffectObjectPic_PCOHLight),
+};
+
+const struct SpriteFrameImage gFieldEffectObjectPicTable_MartOHLight[] = {
+    obj_frame_tiles(gFieldEffectObjectPic_MartOHLight),
+};
+
+const struct SpriteFrameImage gFieldEffectObjectPicTable_PCWindowLight[] = {
+    obj_frame_tiles(gFieldEffectObjectPic_PCWindowLight),
 };
 
 const struct SpriteTemplate gFieldEffectObjectTemplate_BallLight = {
@@ -71,12 +79,30 @@ const struct SpriteTemplate gFieldEffectObjectTemplate_MartLight = {
     .callback = UpdateLightSprite,
 };
 
-const struct SpriteTemplate gFieldEffectObjectTemplate_PCMartOHLight = {
+const struct SpriteTemplate gFieldEffectObjectTemplate_PCOHLight = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NEON_LIGHT,
+    .oam = &gObjectEventBaseOam_16x16,
+    .anims = sAnimTable_Inanimate,
+    .images = gFieldEffectObjectPicTable_PCOHLight,
+    .callback = UpdateLightSprite,
+};
+
+const struct SpriteTemplate gFieldEffectObjectTemplate_MartOHLight = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NEON_LIGHT,
+    .oam = &gObjectEventBaseOam_16x16,
+    .anims = sAnimTable_Inanimate,
+    .images = gFieldEffectObjectPicTable_MartOHLight,
+    .callback = UpdateLightSprite,
+};
+
+const struct SpriteTemplate gFieldEffectObjectTemplate_PCWindowLight = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_LIGHT,
     .oam = &gObjectEventBaseOam_16x16,
     .anims = sAnimTable_Inanimate,
-    .images = gFieldEffectObjectPicTable_PCMartOHLight,
+    .images = gFieldEffectObjectPicTable_PCWindowLight,
     .callback = UpdateLightSprite,
 };
 
@@ -84,7 +110,12 @@ const struct SpriteTemplate *const gFieldEffectLightTemplates[] = {
     &gFieldEffectObjectTemplate_BallLight,
     &gFieldEffectObjectTemplate_PokeCenterLight,
     &gFieldEffectObjectTemplate_MartLight,
-    &gFieldEffectObjectTemplate_PCMartOHLight,
+    &gFieldEffectObjectTemplate_PCOHLight,
+    &gFieldEffectObjectTemplate_MartOHLight,
+    &gFieldEffectObjectTemplate_PCWindowLight,
+    &gFieldEffectObjectTemplate_PCWindowLight,
+    &gFieldEffectObjectTemplate_PCWindowLight,
+    &gFieldEffectObjectTemplate_PCWindowLight,
 };
 
 const struct SpriteTemplate gFieldEffectObjectTemplate_ShadowSmall = {

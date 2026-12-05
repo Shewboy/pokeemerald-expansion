@@ -2854,10 +2854,36 @@ static void SpawnLightSprite(s16 x, s16 y, s16 camX, s16 camY, u32 lightType)
         sprite->subpriority = 0xFF;
         break;
     case LIGHT_TYPE_MART_OH_SIGN:
-        sprite->centerToCornerVecX = -(0 >> 1);
+        sprite->centerToCornerVecX = -(16 >> 1);
         sprite->centerToCornerVecY = -(0 >> 1);
         sprite->oam.priority = 2;
         sprite->subpriority = 0xFF;
+        break;
+    case LIGHT_TYPE_PC_WINDOW1:
+        sprite->centerToCornerVecX = -(-16 >> 1);
+        sprite->centerToCornerVecY = -(0 >> 1);
+        sprite->oam.priority = 1;
+        sprite->subpriority = 0xFF;
+        break;
+    case LIGHT_TYPE_PC_WINDOW2:
+        sprite->centerToCornerVecX = -(0 >> 1);
+        sprite->centerToCornerVecY = -(0 >> 1);
+        sprite->oam.priority = 1;
+        sprite->subpriority = 0xFF;
+        break;
+    case LIGHT_TYPE_PC_WINDOW3:
+        sprite->centerToCornerVecX = -(-9 >> 1);
+        sprite->centerToCornerVecY = -(0 >> 1);
+        sprite->oam.priority = 1;
+        sprite->subpriority = 0xFF;
+        sprite->oam.matrixNum = ST_OAM_HFLIP;
+        break;
+    case LIGHT_TYPE_PC_WINDOW4:
+        sprite->centerToCornerVecX = -(6 >> 1);
+        sprite->centerToCornerVecY = -(0 >> 1);
+        sprite->oam.priority = 1;
+        sprite->subpriority = 0xFF;
+        sprite->oam.matrixNum = ST_OAM_HFLIP;
         break;
     }
 }
