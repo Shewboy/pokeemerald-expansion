@@ -30,6 +30,7 @@ EventScript_PkmnCenterNurse_HealPkmn_Frlg::
 	end
 
 EventScript_PkmnCenterNurse_TakeAndHealPkmn_Frlg::
+	hidefollower
 	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	dofieldeffect FLDEFF_POKECENTER_HEAL
@@ -37,6 +38,7 @@ EventScript_PkmnCenterNurse_TakeAndHealPkmn_Frlg::
 	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterDown
 	waitmovement 0
 	special HealPlayerParty
+	updatefollowingmon
 	return
 
 EventScript_PkmnCenterNurse_CheckTrainerTowerAndUnionRoom_Frlg::

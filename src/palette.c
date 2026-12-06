@@ -9,6 +9,7 @@
 #include "task.h"
 #include "constants/field_weather.h"
 #include "constants/rgb.h"
+#include "rtc.h"
 
 enum
 {
@@ -878,6 +879,7 @@ void TimeMixPalettes(u32 palettes, u16 *src, u16 *dst, struct BlendSettings *ble
     u32 color0, coeff0, color1, coeff1;
     bool8 tint0, tint1;
     u32 defaultColor = DEFAULT_LIGHT_COLOR;
+    bool32 lightsOn = (GetTimeOfDay() == TIME_NIGHT);
 
     if (!palettes)
         return;
@@ -941,7 +943,7 @@ void TimeMixPalettes(u32 palettes, u16 *src, u16 *dst, struct BlendSettings *ble
                 s32 b = (srcColor << 17) >> 27;
                 s32 r2, g2, b2;
 
-                if (srcColor >> 15)
+                if ((srcColor >> 15) && lightsOn)
                 {
                     if (altBlendColor)
                     {
