@@ -1007,8 +1007,8 @@ static void Task_UseRepel(u8 taskId)
 
 void HandleUseExpiredRepel(struct ScriptContext *ctx)
 {
-#if VAR_LAST_REPEL_LURE_USED != 0
-    VarSet(VAR_REPEL_STEP_COUNT, GetItemHoldEffectParam(VarGet(VAR_LAST_REPEL_LURE_USED)));
+#if I_VAR_LAST_REPEL_LURE_USED != 0
+    VarSet(I_VAR_LAST_REPEL_LURE_USED, gSpecialVar_ItemId);
 #endif
 }
 
@@ -1053,8 +1053,8 @@ static void Task_UseLure(u8 taskId)
 
 void HandleUseExpiredLure(struct ScriptContext *ctx)
 {
-#if VAR_LAST_REPEL_LURE_USED != 0
-    VarSet(VAR_REPEL_STEP_COUNT, GetItemHoldEffectParam(VarGet(VAR_LAST_REPEL_LURE_USED)) | REPEL_LURE_MASK);
+#if I_VAR_LAST_REPEL_LURE_USED != 0
+    VarSet(I_VAR_REPEL_STEP_COUNT, GetItemHoldEffectParam(VarGet(I_VAR_LAST_REPEL_LURE_USED)) | REPEL_LURE_MASK);
 #endif
 }
 
@@ -1089,8 +1089,8 @@ static void Task_UseTypeLure(u8 taskId)
         VarSet(VAR_REPEL_STEP_COUNT, 0);
         VarSet(VAR_TYPE_LURE_STEP_COUNT, GetItemHoldEffectParam(gSpecialVar_ItemId));
         VarSet(VAR_TYPE_LURE_TYPE, type);
-    #if VAR_LAST_REPEL_LURE_USED != 0
-        VarSet(VAR_LAST_REPEL_LURE_USED, gSpecialVar_ItemId);
+    #if I_VAR_LAST_REPEL_LURE_USED != 0
+        VarSet(I_VAR_LAST_REPEL_LURE_USED, gSpecialVar_ItemId);
     #endif
         RemoveUsedItem();
         if (CurrentBattlePyramidLocation() == PYRAMID_LOCATION_NONE)
@@ -1102,8 +1102,8 @@ static void Task_UseTypeLure(u8 taskId)
 
 void HandleUseExpiredTypeLure(struct ScriptContext *ctx)
 {
-#if VAR_LAST_REPEL_LURE_USED != 0
-    VarSet(VAR_TYPE_LURE_STEP_COUNT, GetItemHoldEffectParam(VarGet(VAR_LAST_REPEL_LURE_USED)));
+#if I_VAR_LAST_REPEL_LURE_USED != 0
+    VarSet(I_VAR_TYPE_LURE_STEP_COUNT, GetItemHoldEffectParam(VarGet(I_VAR_LAST_REPEL_LURE_USED)));
 #endif
 }
 

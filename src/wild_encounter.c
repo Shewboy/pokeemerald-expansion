@@ -208,7 +208,7 @@ u32 ChooseWildMonIndex_Land(void)
 
     if (LURE_STEP_COUNT != 0)
     {
-        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        switch (VarGet(I_VAR_LAST_REPEL_LURE_USED))
         {
             case ITEM_LURE:
                 if (RandomChance(RNG_NONE, 1, 5))
@@ -295,7 +295,7 @@ u32 ChooseWildMonIndex_Water(void)
 
     if (LURE_STEP_COUNT != 0)
     {
-        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        switch (VarGet(I_VAR_LAST_REPEL_LURE_USED))
         {
             case ITEM_LURE:
                 if (RandomChance(RNG_NONE, 1, 5))
@@ -355,7 +355,7 @@ u32 ChooseWildMonIndex_Rocks(void)
 
      if (LURE_STEP_COUNT != 0)
     {
-        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        switch (VarGet(I_VAR_LAST_REPEL_LURE_USED))
         {
             case ITEM_LURE:
                 if (RandomChance(RNG_NONE, 4, 45))
@@ -414,7 +414,7 @@ static u32 ChooseWildMonIndex_Fishing(u8 rod)
         
         if (LURE_STEP_COUNT != 0)
         {
-            switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+            switch (VarGet(I_VAR_LAST_REPEL_LURE_USED))
             {
                 case ITEM_LURE:
                     if (RandomChance(RNG_NONE, 3, 95))
@@ -456,7 +456,7 @@ u32 ChooseWildMonIndex_Headbutt(void)
 
     if (LURE_STEP_COUNT != 0)
     {
-        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        switch (VarGet(I_VAR_LAST_REPEL_LURE_USED))
         {
             case ITEM_LURE:
                 if (RandomChance(RNG_NONE, 4, 45))
@@ -511,7 +511,7 @@ u32 ChooseWildMonIndex_LongGrass(void)
 
     if (LURE_STEP_COUNT != 0)
     {
-        switch (VarGet(VAR_LAST_REPEL_LURE_USED))
+        switch (VarGet(I_VAR_LAST_REPEL_LURE_USED))
         {
             case ITEM_LURE:
                 if (RandomChance(RNG_NONE, 1, 5))
@@ -729,31 +729,27 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         wildMonIndex = ChooseWildMonIndex_Land();
         break;
     case WILD_AREA_LONG_GRASS:
-        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS))
             break;
-        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS))
             break;
-        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS))
             break;
-        if (OW_LIGHTNING_ROD >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_LIGHTNING_ROD, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+        if (OW_LIGHTNING_ROD >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_LIGHTNING_ROD, &wildMonIndex, NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS))
             break;
-        if (OW_FLASH_FIRE >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_FIRE, ABILITY_FLASH_FIRE, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+        if (OW_FLASH_FIRE >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_FIRE, ABILITY_FLASH_FIRE, &wildMonIndex, NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS))
             break;
-        if (OW_HARVEST >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_GRASS, ABILITY_HARVEST, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+        if (OW_HARVEST >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_GRASS, ABILITY_HARVEST, &wildMonIndex, NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS))
             break;
-        if (OW_STORM_DRAIN >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_WATER, ABILITY_STORM_DRAIN, &wildMonIndex, LONG_GRASS_WILD_COUNT))
+        if (OW_STORM_DRAIN >= GEN_8 && TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_WATER, ABILITY_STORM_DRAIN, &wildMonIndex, NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS))
             break;
 
         wildMonIndex = ChooseWildMonIndex_LongGrass();
         break;
     case WILD_AREA_WATER:
-<<<<<<< HEAD
-        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, WATER_WILD_COUNT))
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
             break;
-        if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, WATER_WILD_COUNT))
-=======
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_STEEL, ABILITY_MAGNET_PULL, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
->>>>>>> expansion/1.18.0
             break;
         if (TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildMonInfo->wildPokemon, TYPE_ELECTRIC, ABILITY_STATIC, &wildMonIndex, NUM_WATER_MONS_ENCOUNTER_SLOTS))
             break;
@@ -769,19 +765,19 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         wildMonIndex = ChooseWildMonIndex_Water();
         break;
     case WILD_AREA_ROCKS:
-        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, ROCK_WILD_COUNT))
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS))
             break;
         
         wildMonIndex = ChooseWildMonIndex_Rocks();
         break;
     case WILD_AREA_HEADBUTT:
-        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, HEADBUTT_WILD_COUNT))
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, NUM_HEADBUTT_MONS_ENCOUNTER_SLOTS))
             break;    
     
         wildMonIndex = ChooseWildMonIndex_Headbutt();
         break;
     case WILD_AREA_FISHING:
-        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, FISH_WILD_COUNT))
+        if (TryGetLureInfluencedWildMonIndex(wildMonInfo->wildPokemon, &wildMonIndex, NUM_FISHING_MONS_ENCOUNTER_SLOTS))
             break;
     case WILD_AREA_HIDDEN:
     default:
@@ -1518,7 +1514,7 @@ static u8 GetMaxLevelOfSpeciesInWildTable(const struct WildPokemon *wildMon, enu
         numMon = NUM_LAND_MONS_ENCOUNTER_SLOTS;
         break;
     case WILD_AREA_LONG_GRASS:
-        numMon = LONG_GRASS_WILD_COUNT;
+        numMon = NUM_LONG_GRASS_MONS_ENCOUNTER_SLOTS;
         break;
     case WILD_AREA_WATER:
         numMon = NUM_WATER_MONS_ENCOUNTER_SLOTS;
@@ -1527,7 +1523,7 @@ static u8 GetMaxLevelOfSpeciesInWildTable(const struct WildPokemon *wildMon, enu
         numMon = NUM_ROCK_SMASH_MONS_ENCOUNTER_SLOTS;
         break;
     case WILD_AREA_HEADBUTT:
-        numMon = HEADBUTT_WILD_COUNT;
+        numMon = NUM_HEADBUTT_MONS_ENCOUNTER_SLOTS;
         break;
     default:
     case WILD_AREA_FISHING:
@@ -1553,7 +1549,7 @@ static bool8 TryGetLureInfluencedWildMonIndex(const struct WildPokemon *wildMon,
     else if (Random() % 2 != 0)
         return FALSE;
     
-    return TryGetRandomWildMonIndexByType(wildMon, type, LAND_WILD_COUNT, monIndex);    
+    return TryGetRandomWildMonIndexByType(wildMon, type, size, monIndex);    
 }
 
 #ifdef BUGFIX
