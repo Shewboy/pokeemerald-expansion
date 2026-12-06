@@ -1014,7 +1014,7 @@ void CreateBoxMon(struct BoxPokemon *boxMon, enum Species species, u8 level, u32
     u32 teraType = value == 0 ? GetSpeciesType(species, 0) : GetSpeciesType(species, 1);
     SetBoxMonData(boxMon, MON_DATA_TERA_TYPE, &teraType);
     //using gen 3-4 ability formula, it was changed in later gens
-    if (GetSpeciesAbility(species, 2) != ABILITY_NONE && Random() % 100 < 10) {// 10% chance that a Pokemon has its hidden ability
+    if (GetSpeciesAbility(species, 2) != ABILITY_NONE && Random() % 20 < 1) {// 5% chance that any Pokemon obtained by the player (wild, gifts, fossil, etc.) has its hidden ability
         u32 hiddenAbilityNum = 2;
         SetBoxMonData(boxMon, MON_DATA_ABILITY_NUM, &hiddenAbilityNum);
     }

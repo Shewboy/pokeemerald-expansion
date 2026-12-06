@@ -2,440 +2,103 @@ mapscripts ShaydwellTown_Frlg_MapScripts {
 }
 
 
-##### Basic script for obtaining a Pokemon from a Poke Ball
+##### STORY EVENTS
 
 
-// script ShaydwellTown_EventScript_Pokeball{
-    //lockall
-    //showmonpic(SPECIES_TYROGUE, 10,3)
-    //playmoncry(SPECIES_TYROGUE, CRY_MODE_NORMAL)
-    //msgbox("Do you want to choose Tyrogue?", MSGBOX_YESNO)
-    //if(var(VAR_RESULT) == YES){
-        //givemon(SPECIES_TYROGUE, 5)
-        //if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            //playfanfare(MUS_OBTAIN_ITEM)
-            //msgbox("Received Tyrogue")
-            //removeobject(5)
-            //setflag(FLAG_UNUSED_0x025)
-            //call(NicknamePartyMon)
-        //}
-        //elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            //playfanfare(MUS_OBTAIN_ITEM)
-            //msgbox("Received Tyrogue")
-            //removeobject(5)
-            //setflag(FLAG_UNUSED_0x025)
-            //call(NicknamePartyMon)
-        //}
-        //else{
-            //hidemonpic
-            //msgbox("No more room")
-        //}
-    //}
-    //else{
-        //hidemonpic
-        //msgbox(ShaydwellTown_NotChosen)
-    //}
-    //setflag(FLAG_SYS_POKEMON_GET)
-    //setvar(VAR_SHAYDWELL_TOWN_STATE, 1)
-    //waitmessage
-    //releaseall
-    //end
-//}
-
-script NicknamePartyMon{
-    msgbox("Give it a nickname?", MSGBOX_YESNO)
-    hidemonpic
-    if(var(VAR_RESULT) == YES){
-        call(Common_EventScript_GetGiftMonPartySlot)
-        call(Common_EventScript_NameReceivedPartyMon)
-    }
-}
-
-script NicknameBoxMon{
-    msgbox("Give it a nickname?", MSGBOX_YESNO)
-    hidemonpic
-    if(var(VAR_RESULT) == YES){
-        call(Common_EventScript_NameReceivedBoxMon)
-    }
-    msgbox("Transferred to PC")
-}
-
-text ShaydwellTown_NotChosen{
-    "Better leave it then."
-}
-
-
-##### Signposts
-
-
-script ShaydwellTown_Text_TownSign {
+script ShaydwellTown_Trigger_Dad0 {
     lockall
-    msgbox("Shaydwell Town\n\qoA premier community\qc", MSGBOX_SIGN)
-    releaseall
+    setvar(VAR_TEMP_1, 1)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
 }
 
-script ShaydwellTown_Text_PlayerHouseSign {
+script ShaydwellTown_Trigger_Dad1 {
     lockall
-    msgbox("{PLAYER}'s House", MSGBOX_SIGN)
-    releaseall
+    setvar(VAR_TEMP_1, 2)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
 }
 
-script ShaydwellTown_Text_CodyHouseSign {
+script ShaydwellTown_Trigger_Dad2 {
     lockall
-    msgbox("Cody's House", MSGBOX_SIGN)
-    releaseall
+    setvar(VAR_TEMP_1, 3)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
 }
 
+script ShaydwellTown_Trigger_Dad3 {
+    lockall
+    setvar(VAR_TEMP_1, 4)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
+}
 
-##### Scripts for the event where your Dad gives you Tyrogue
+script ShaydwellTown_Trigger_Dad4 {
+    lockall
+    setvar(VAR_TEMP_1, 5)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
+}
 
+script ShaydwellTown_Trigger_Dad5 {
+    lockall
+    setvar(VAR_TEMP_1, 6)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
+}
 
-script ShaydwellTown_Trigger_DadGiveMon1 {
+script ShaydwellTown_Trigger_Dad6 {
+    lockall
+    setvar(VAR_TEMP_1, 7)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
+}
+
+script ShaydwellTown_Trigger_Dad7 {
+    lockall
+    setvar(VAR_TEMP_1, 8)
+    goto(ShaydwellTown_EventScript_DadGiveMon)
+    end
+}
+
+script ShaydwellTown_EventScript_DadGiveMon {
     if(!flag(FLAG_SYS_POKEMON_GET)){
         lock
         applymovement(1, moves(
-            face_right
+            face_player
         ))
         msgbox(format("Hey bubby! Did Mom send you out here?"))
         closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
+        switch(var(VAR_TEMP_1)) {
+            case 0:
+                waitmovement(0)
+            case 1:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                waitmovement(0)
+            case 2:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                applymovement(1, moves(walk_right))
+            case 3:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                applymovement(1, moves(walk_right * 2))
+            case 4:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                applymovement(1, moves(walk_right * 3))
+            case 5:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                applymovement(1, moves(walk_right * 4))
+            case 6:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                applymovement(1, moves(walk_right * 5))
+            case 7:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                applymovement(1, moves(walk_right * 6))
+            case 8:
+                applymovement(LOCALID_PLAYER, moves(face_left))
+                applymovement(1, moves(walk_right * 7))
+            default:
+        }
         waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon2 {
-    if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        applymovement(1, moves(
-            face_right
-        ))
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
-        closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
-        applymovement(1, moves(
-        walk_right
-        ))
-        waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon3 {
-    if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        applymovement(1, moves(
-            face_right
-        ))
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
-        closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
-        applymovement(1, moves(
-        walk_right * 2
-        ))
-        waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon4 {
-    if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        applymovement(1, moves(
-            face_right
-        ))
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
-        closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
-        applymovement(1, moves(
-        walk_right * 3
-        ))
-        waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon5 {
-    if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        applymovement(1, moves(
-            face_right
-        ))
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
-        closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
-        applymovement(1, moves(
-        walk_right * 4
-        ))
-        waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon6 {
-   if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        applymovement(1, moves(
-            face_right
-        ))
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
-        closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
-        applymovement(1, moves(
-        walk_right * 5
-        ))
-        waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon7 {
-    if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        applymovement(1, moves(
-            face_right
-        ))
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
-        closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
-        applymovement(1, moves(
-        walk_right * 6
-        ))
-        waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon8 {
-    if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        applymovement(1, moves(
-            face_right
-        ))
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
-        closemessage
-        applymovement(LOCALID_PLAYER, moves(
-            face_left
-        ))
-        applymovement(1, moves(
-        walk_right * 7
-        ))
-        waitmovement(0)
-        msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
-        givemon(SPECIES_TYROGUE, 5)
-        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC){
-            playfanfare(MUS_OBTAIN_ITEM)
-            msgbox("Received Tyrogue!")
-            waitfanfare
-            call(NicknamePartyMon)
-        }
-        else{
-            hidemonpic
-            msgbox("No more room")
-        }
-            msgbox(format("It feels like just yesterday you were taking your first steps! Time really does fly, huh?\pAnyway, why don't you practice battling against some of the Pok\emon in our backyard?"))
-        setflag(FLAG_SYS_POKEMON_GET)
-        setvar(VAR_SHAYDWELL_INTRO_STATE, 2)
-        waitmessage
-        release
-        }
-    else{
-        }
-}
-
-script ShaydwellTown_Trigger_DadGiveMon9 {
-    if(!flag(FLAG_SYS_POKEMON_GET)){
-        lock
-        faceplayer
-        msgbox(format("Hey bubby! Did Mom send you out here?"))
         msgbox(format("Nevermind the yard work. I've got a surprise for you.\pI think you're finally old enough to have your very own Pok\emon.\pI got this from one of my old construction buddies. He said to give it a good home!"))
         givemon(SPECIES_TYROGUE, 5)
         if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY){
@@ -466,6 +129,45 @@ script ShaydwellTown_Trigger_DadGiveMon9 {
         msgbox(format("I love you, bubby! You make me proud every day."))
         release
         }
+}
+
+script NicknamePartyMon{
+    msgbox("Give it a nickname?", MSGBOX_YESNO)
+    hidemonpic
+    if(var(VAR_RESULT) == YES){
+        call(Common_EventScript_GetGiftMonPartySlot)
+        call(Common_EventScript_NameReceivedPartyMon)
+    }
+}
+
+script NicknameBoxMon{
+    msgbox("Give it a nickname?", MSGBOX_YESNO)
+    hidemonpic
+    if(var(VAR_RESULT) == YES){
+        call(Common_EventScript_NameReceivedBoxMon)
+    }
+    msgbox("Transferred to PC")
+}
+
+##### Signposts
+
+
+script ShaydwellTown_Text_TownSign {
+    lockall
+    msgbox("Shaydwell Town\n\qoA premier community\qc", MSGBOX_SIGN)
+    releaseall
+}
+
+script ShaydwellTown_Text_PlayerHouseSign {
+    lockall
+    msgbox("{PLAYER}'s House", MSGBOX_SIGN)
+    releaseall
+}
+
+script ShaydwellTown_Text_CodyHouseSign {
+    lockall
+    msgbox("Cody's House", MSGBOX_SIGN)
+    releaseall
 }
 
 

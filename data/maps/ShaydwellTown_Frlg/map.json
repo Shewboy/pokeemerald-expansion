@@ -37,7 +37,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ShaydwellTown_Trigger_DadGiveMon9",
+      "script": "ShaydwellTown_EventScript_DadGiveMon",
       "flag": "0"
     },
     {
@@ -177,7 +177,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon7"
+      "script": "ShaydwellTown_Trigger_Dad6"
     },
     {
       "type": "trigger",
@@ -186,7 +186,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon6"
+      "script": "ShaydwellTown_Trigger_Dad5"
     },
     {
       "type": "trigger",
@@ -195,7 +195,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon5"
+      "script": "ShaydwellTown_Trigger_Dad4"
     },
     {
       "type": "trigger",
@@ -204,7 +204,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon4"
+      "script": "ShaydwellTown_Trigger_Dad3"
     },
     {
       "type": "trigger",
@@ -213,7 +213,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon2"
+      "script": "ShaydwellTown_Trigger_Dad1"
     },
     {
       "type": "trigger",
@@ -222,7 +222,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon1"
+      "script": "ShaydwellTown_Trigger_Dad0"
     },
     {
       "type": "trigger",
@@ -258,7 +258,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon8"
+      "script": "ShaydwellTown_Trigger_Dad7"
     },
     {
       "type": "trigger",
@@ -267,7 +267,7 @@
       "elevation": 0,
       "var": "VAR_SHAYDWELL_INTRO_STATE",
       "var_value": "1",
-      "script": "ShaydwellTown_Trigger_DadGiveMon3"
+      "script": "ShaydwellTown_Trigger_Dad2"
     }
   ],
   "bg_events": [
