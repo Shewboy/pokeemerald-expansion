@@ -235,6 +235,8 @@ void NewGameInitData(void)
     ResetDexNav();
     ClearFollowerNPCData();
     FlagSet(FLAG_SYS_CLOCK_SET);
+    FlagSet(FLAG_SYS_B_DASH);
+    FlagSet(FLAG_RECEIVED_RUNNING_SHOES);
 }
 
 static void ResetMiniGamesRecords(void)

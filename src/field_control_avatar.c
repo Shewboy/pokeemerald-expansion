@@ -84,6 +84,7 @@ static void SetMsgSignPostAndVarFacing(enum Direction playerDirection);
 static void SetUpWalkIntoSignScript(const u8 *script, enum Direction playerDirection);
 static u32 GetFacingSignpostType(u16 metatileBehvaior, enum Direction direction);
 static const u8 *GetSignpostScriptAtMapPosition(struct MapPosition *position);
+extern const u8 EventScript_AutoRunToggle[];
 
 void FieldClearPlayerInput(struct FieldInput *input)
 {
@@ -107,6 +108,22 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
     u8 tileTransitionState = gPlayerAvatar.tileTransitionState;
     u8 runningState = gPlayerAvatar.runningState;
     bool8 forcedMove = MetatileBehavior_IsForcedMovementTile(GetPlayerCurMetatileBehavior(runningState));
+
+    if ((newKeys & L_BUTTON) && FlagGet(FLAG_SYS_B_DASH))
+    {
+        if (FlagGet(FLAG_SYS_AUTO_RUN_ENABLED))
+        {
+            FlagClear(FLAG_SYS_AUTO_RUN_ENABLED);
+            ScriptContext_SetupScript(EventScript_AutoRunToggle);
+            PlaySE(SE_PC_OFF);
+        }
+        else
+        {
+            FlagSet(FLAG_SYS_AUTO_RUN_ENABLED);
+            ScriptContext_SetupScript(EventScript_AutoRunToggle);
+            PlaySE(SE_PC_LOGIN);
+        }
+    }
 
     if ((tileTransitionState == T_TILE_CENTER && forcedMove == FALSE) || tileTransitionState == T_NOT_MOVING)
     {

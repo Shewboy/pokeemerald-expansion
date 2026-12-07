@@ -1763,6 +1763,7 @@ Text_Yuck::
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
 	.include "data/scripts/wild_encounter.inc"
+	.include "data/scripts/autorun.inc"
 	.include "data/maps/ShaydwellTown_Frlg/scripts.inc"
 	.include "data/maps/ShaydwellTown_Frlg/text.inc"
 

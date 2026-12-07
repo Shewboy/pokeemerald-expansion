@@ -908,8 +908,12 @@ static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
         return;
     }
 
+    bool8 wantsToRun = (heldKeys & B_BUTTON) ? TRUE : FALSE;
+    if (FlagGet(FLAG_SYS_AUTO_RUN_ENABLED))
+        wantsToRun = !wantsToRun;
+
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_UNDERWATER)
-     && (heldKeys & B_BUTTON)
+     && wantsToRun
      && FlagGet(FLAG_SYS_B_DASH)
      && IsRunningDisallowed(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior) == 0
      && !FollowerNPCComingThroughDoor()
