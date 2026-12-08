@@ -2,6 +2,7 @@ mapscripts ShaydwellTown_PlayersHouse_1F_Frlg_MapScripts {
     MAP_SCRIPT_ON_TRANSITION: ShaydwellTown_PlayersHouse_1F_EventScript_SetRespawn
     MAP_SCRIPT_ON_FRAME_TABLE [
         VAR_SHAYDWELL_INTRO_STATE, 0: ShaydwellTown_PlayersHouse_1F_Mom_Go_Help_Dad
+        VAR_SHAYDWELL_INTRO_STATE, 2: ShaydwellTown_PlayersHouse_1F_Mom_PokeBalls
     ]
 }
 
@@ -12,20 +13,11 @@ script ShaydwellTown_PlayersHouse_1F_EventScript_SetRespawn{
 
 script ShaydwellTown_PlayersHouse_1F_Mom_Go_Help_Dad{
     lock
-    applymovement(1, moves(
-            face_right
-    ))
-    waitmovement(0)
-    msgbox(format("Oh good, {PLAYER}, you're awake."))
-    closemessage
-    applymovement(LOCALID_PLAYER, moves(
-        face_left
-    ))
-    applymovement(1, moves(
-        walk_right * 5
-    ))
-    waitmovement(0)
-    msgbox(format("Your father is in the backyard doing yard work. Why don't you lend him a hand?"))
+    applymovement(LOCALID_PLAYER, moves(walk_left * 5))
+    waitmovement
+    applymovement(1, moves(face_right))
+    waitmovement
+    msgbox(format("Oh good, {PLAYER}, you're awake.\pYour father is in the backyard doing yard work. Why don't you lend him a hand?"))
     setvar(VAR_SHAYDWELL_INTRO_STATE, 1)
     release
 }
@@ -41,6 +33,20 @@ script ShaydwellTown_PlayersHouse_1F_Trigger_Dont_Leave{
         walk_up
     ))
     waitmovement(0)
+    release
+}
+
+script ShaydwellTown_PlayersHouse_1F_Mom_PokeBalls{
+    lock
+    applymovement(LOCALID_PLAYER, moves(face_left, walk_left * 3))
+    waitmovement
+    applymovement(1, moves(face_right))
+    waitmovement
+    msgbox(format("So, were you surprised? I hope I didn't spoil it!\pDid Dad give you any Pok\e Balls?\pHe must have gotten so worked up that he forgot."))
+    giveitem(ITEM_POKE_BALL,5)
+    waitfanfare
+    msgbox(format("The world is your Cloyster now, honey.\pJust don't forget to call us once in a while, okay?\pAnd be safe!"))
+    setvar(VAR_SHAYDWELL_INTRO_STATE, 3)
     release
 }
 

@@ -11,3 +11,9 @@ script ShaydwellTown_PlayersHouse_2F_Text_PlayedWithNES{
     msgbox(format("{PLAYER} played with the NES.\p...Okay!\nIt's time to go!"))
     release
 }
+
+script EventScript_ShaydwellTown_PlayersHouse_2F_TipsSign{
+    lock
+    msgbox(format("{COLOR BLUE}{SHADOW LIGHT_BLUE}Hold B {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}while moving to run.\pAlternatively, you can {COLOR BLUE}{SHADOW LIGHT_BLUE}press L {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}to toggle auto run."))
+    release
+}

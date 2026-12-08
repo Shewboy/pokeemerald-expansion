@@ -326,6 +326,7 @@ script ShaydwellTown_Trigger_BlockPathNorth{
         face_player
     ))
     msgbox("Hey, kid! It's not safe past here.")
+    closemessage
     applymovement(OBJ_EVENT_ID_PLAYER, moves(
         walk_down
     ))

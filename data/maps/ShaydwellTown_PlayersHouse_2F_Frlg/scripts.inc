@@ -18,8 +18,24 @@ ShaydwellTown_PlayersHouse_2F_Text_PlayedWithNES::
 	return
 
 
+EventScript_ShaydwellTown_PlayersHouse_2F_TipsSign::
+# 16 "data/maps/ShaydwellTown_PlayersHouse_2F_Frlg/scripts.pory"
+	lock
+# 17 "data/maps/ShaydwellTown_PlayersHouse_2F_Frlg/scripts.pory"
+	msgbox EventScript_ShaydwellTown_PlayersHouse_2F_TipsSign_Text_0
+# 18 "data/maps/ShaydwellTown_PlayersHouse_2F_Frlg/scripts.pory"
+	release
+	return
+
+
 ShaydwellTown_PlayersHouse_2F_Text_PlayedWithNES_Text_0:
 # 11 "data/maps/ShaydwellTown_PlayersHouse_2F_Frlg/scripts.pory"
 	.string "{PLAYER} played with the NES.\p"
 	.string "...Okay!\n"
 	.string "It's time to go!$"
+
+EventScript_ShaydwellTown_PlayersHouse_2F_TipsSign_Text_0:
+# 17 "data/maps/ShaydwellTown_PlayersHouse_2F_Frlg/scripts.pory"
+	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Hold B {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}while moving to run.\p"
+	.string "Alternatively, you can {COLOR BLUE}{SHADOW LIGHT_BLUE}press L {COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}to\n"
+	.string "toggle auto run.$"

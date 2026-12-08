@@ -595,10 +595,12 @@ ShaydwellTown_Trigger_BlockPathNorth::
 # 328 "data/maps/ShaydwellTown_Frlg/scripts.pory"
 	msgbox ShaydwellTown_Trigger_BlockPathNorth_Text_0
 # 329 "data/maps/ShaydwellTown_Frlg/scripts.pory"
+	closemessage
+# 330 "data/maps/ShaydwellTown_Frlg/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, ShaydwellTown_Trigger_BlockPathNorth_Movement_0
-# 332 "data/maps/ShaydwellTown_Frlg/scripts.pory"
-	waitmovement 0
 # 333 "data/maps/ShaydwellTown_Frlg/scripts.pory"
+	waitmovement 0
+# 334 "data/maps/ShaydwellTown_Frlg/scripts.pory"
 	release
 	return
 
@@ -699,9 +701,9 @@ ShaydwellTown_EventScript_DadGiveMon_Movement_8:
 	walk_right
 	step_end
 
-# 329 "data/maps/ShaydwellTown_Frlg/scripts.pory"
-ShaydwellTown_Trigger_BlockPathNorth_Movement_0:
 # 330 "data/maps/ShaydwellTown_Frlg/scripts.pory"
+ShaydwellTown_Trigger_BlockPathNorth_Movement_0:
+# 331 "data/maps/ShaydwellTown_Frlg/scripts.pory"
 	walk_down
 	step_end
 

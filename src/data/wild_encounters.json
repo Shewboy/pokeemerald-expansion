@@ -43586,11 +43586,6 @@
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_SKWOVET"
-              },
-              {
-                "min_level": 2,
-                "max_level": 2,
                 "species": "SPECIES_WURMPLE"
               },
               {
@@ -43611,7 +43606,12 @@
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_WURMPLE"
+                "species": "SPECIES_FLETCHLING"
+              },
+              {
+                "min_level": 2,
+                "max_level": 2,
+                "species": "SPECIES_PIDOVE"
               },
               {
                 "min_level": 2,
@@ -43636,7 +43636,7 @@
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 50,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
@@ -43735,7 +43735,7 @@
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 50,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
@@ -43834,7 +43834,7 @@
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 90,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
@@ -43933,7 +43933,7 @@
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 50,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
@@ -44997,68 +44997,68 @@
             "mons": [
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_SKWOVET"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_SKWOVET"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
-                "species": "SPECIES_SKWOVET"
-              },
-              {
-                "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
-                "species": "SPECIES_WURMPLE"
-              },
-              {
-                "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_FLETCHLING"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_PIDOVE"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
                 "species": "SPECIES_FLETCHLING"
               },
               {
                 "min_level": 2,
-                "max_level": 3,
+                "max_level": 2,
+                "species": "SPECIES_PIDOVE"
+              },
+              {
+                "min_level": 2,
+                "max_level": 2,
+                "species": "SPECIES_FLETCHLING"
+              },
+              {
+                "min_level": 2,
+                "max_level": 2,
                 "species": "SPECIES_PIDOVE"
               }
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 50,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
@@ -45157,7 +45157,7 @@
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 50,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
@@ -45256,7 +45256,7 @@
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 90,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
@@ -45355,7 +45355,7 @@
             ]
           },
           "headbutt_mons": {
-            "encounter_rate": 50,
+            "encounter_rate": 180,
             "mons": [
               {
                 "min_level": 5,
