@@ -162,7 +162,7 @@
 #define FLAG_HIDE_PRODEMIA_UMBRA_THIEF                     0x0B9
 #define FLAG_HIDE_SALLY_HOLLY_PRODEMIA                     0x0BA
 #define FLAG_EXP_SHARE                                     0x0BB
-#define FLAG_0x0BC               0x0BC
+#define FLAG_RECEIVED_WISE_GLASSES_FROM_MAN                0x0BC
 #define FLAG_0x0BD               0x0BD
 #define FLAG_0x0BE               0x0BE
 #define FLAG_0x0BF               0x0BF

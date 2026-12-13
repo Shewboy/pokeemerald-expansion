@@ -6576,6 +6576,15 @@ enum Species GetSpeciesPreEvolution(enum Species species)
     return SPECIES_NONE;
 }
 
+bool8 IsSpeciesFullyEvolved(void)
+{
+    u16 species = gSpecialVar_Result;
+    
+    if (GetSpeciesPreEvolution(species) != SPECIES_NONE && GetSpeciesEvolutions(species) == NULL)
+        return TRUE;
+    return FALSE;
+}
+
 void UpdateDaysPassedSinceFormChange(u16 days)
 {
     u32 i;

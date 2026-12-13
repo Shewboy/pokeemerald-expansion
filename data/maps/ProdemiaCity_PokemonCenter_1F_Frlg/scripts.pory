@@ -37,7 +37,7 @@ script ProdemiaCity_PokemonCenter_1F_EventScript_Gentleman {
 	else {
 		lock
 		faceplayer
-		msgbox(format("Having your Pok\emon lose HP every few steps can be scary.\pLuckily it goes away just before they faint."))
+		msgbox(format("Seeing your Pok\emon lose HP every few steps can be scary.\pLuckily it fades away just before they faint."))
 		release
 	}
 }

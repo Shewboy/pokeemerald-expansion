@@ -638,3 +638,4 @@ gSpecials::
 	def_special CheckAddCoins
 	def_special HeadbuttWildEncounter
 	def_special TrashcanGenerateItem
+	def_special IsSpeciesFullyEvolved

@@ -4,6 +4,22 @@ mapscripts ProdemiaCity_House3_Frlg_MapScripts {
 script ProdemiaCity_House3_EventScript_WiseMan {
     lock
     faceplayer
-    msgbox(format("This city has changed a lot since I was a child.\pBut \qodifferent\qc doesn't have to mean \qobad\qc.\pSure, the constant construction bothers me at times.\pBut it's also a sign that Prodemia is thriving."))
+    if (!flag(FLAG_RECEIVED_WISE_GLASSES_FROM_MAN)) {
+        msgbox(format("This city has changed a lot since I was a child.\pBut \qodifferent\qc doesn't have to mean \qobad\qc.\pSure, the constant construction bothers me at times.\pBut it's also a sign that Prodemia is thriving.\pShow me a Pok\emon that has embraced change, and I'll give you something special."))
+        chooseboxmon
+        waitstate
+        specialvar(VAR_RESULT, IsSpeciesFullyEvolved)
+        if(var(VAR_RESULT) == TRUE) {
+            msgbox(format("Ah, this Pok\emon appears to have fully embraced change!\pTake this as a reward for your open-mindedness."))
+            giveitem(ITEM_WISE_GLASSES, 1)
+            setflag(FLAG_RECEIVED_WISE_GLASSES_FROM_MAN)
+        }
+        else {
+            msgbox(format("Hm, this Pok\emon does not seem to have embraced change.\pCome back and show me one that has."))
+        }
+    }
+    else {
+        msgbox(format("The only constant in life is change.\pEmbrace this fact, and you will find peace."))
+    }
     release
 }

@@ -103,9 +103,9 @@ ProdemiaCity_PokemonCenter_1F_EventScript_Gentleman_Text_0:
 
 ProdemiaCity_PokemonCenter_1F_EventScript_Gentleman_Text_1:
 # 40 "data/maps/ProdemiaCity_PokemonCenter_1F_Frlg/scripts.pory"
-	.string "Having your Pokémon lose HP every few\n"
+	.string "Seeing your Pokémon lose HP every few\n"
 	.string "steps can be scary.\p"
-	.string "Luckily it goes away just before they\n"
+	.string "Luckily it fades away just before they\n"
 	.string "faint.$"
 
 ProdemiaCity_PokemonCenter_1F_EventScript_Woman_Text_0:
