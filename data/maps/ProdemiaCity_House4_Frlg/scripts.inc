@@ -28,10 +28,10 @@ ProdemiaCity_House4_EventScript_Son::
 
 ProdemiaCity_House4_EventScript_Mother_Text_0:
 # 7 "data/maps/ProdemiaCity_House4_Frlg/scripts.pory"
-	.string "I can't get him to stop pretending to be\n"
-	.string "a Gurdurr.\p"
-	.string "He keeps carrying stuff over his head\n"
-	.string "and grunting.$"
+	.string "My son claims he wants to be a Gurdurr\n"
+	.string "when he grows up...\p"
+	.string "He won't stop carrying stuff over his\n"
+	.string "head and grunting.$"
 
 ProdemiaCity_House4_EventScript_Son_Text_0:
 # 14 "data/maps/ProdemiaCity_House4_Frlg/scripts.pory"

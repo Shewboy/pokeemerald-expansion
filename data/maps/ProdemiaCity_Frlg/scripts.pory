@@ -118,6 +118,7 @@ script ProdemiaCity_EventScript_ReceivePokedex {
     applymovement(26, moves(walk_left * 8, walk_up * 2, face_left))
     waitmovement
     msgbox(format("SALLY: Are your Pok\emon hurt?\pHere, let me heal them."))
+    closemessage
     call(Common_EventScript_OutOfCenterPartyHeal)
     msgbox(format("HOLLY: Judging by your expression, I assume you couldn't get the book back.\pDon't be hard on yourself, {PLAYER}. Your bravery speaks volumes!"))
     applymovement(26, moves(face_up))
@@ -152,7 +153,12 @@ script ProdemiaCity_EventScript_ReceivePokedex {
     applymovement(26, moves(face_left))
     waitmovement
     msgbox(format("SALLY: {PLAYER}, I've read that one of the best ways to learn about Pok\emon is through battling.\pMaybe we can plan to meet up and battle each other on our journeys. Sorta like rivals!"))
-    msgbox(format("HOLLY: That's a wonderful idea, Sally! Nothing like a little friendly competition to keep you motivated.\pWhile we're on the subject, you can also take on the Meddoh League. The first gym is just to the west of here, in Grodeo Town."))
+    applymovement(25, moves(face_down))
+    waitmovement
+    msgbox(format("HOLLY: That's a wonderful idea, Sally! Nothing like a little friendly competition to keep you motivated."))
+    applymovement(25, moves(face_left))
+    waitmovement
+    msgbox(format("While we're on the subject, you can also take on the Meddoh League. The first gym is just to the west of here, in Grodeo Town."))
     msgbox(format("SALLY: Sounds like a plan! Come to Route 2 once you're ready, {PLAYER}!"))
     closemessage
     applymovement(26, moves(walk_left * 2, walk_up, walk_left))
@@ -374,7 +380,7 @@ script EventScript_ProdemiaCity_WomanEast {
 script EventScript_ProdemiaCity_TrashcanGuy {
     lock
     faceplayer
-    msgbox(format("I wasn't trash picking, I swear!\p.....\lAlright, you got me.\pBut don't knock it til you try it! I've found some pretty neat stuff."))
+    msgbox(format("I wasn't trash picking, I swear!\p.....\lAlright, you got me.\pBut don't knock it til you try it! I've found some pretty neat stuff.\pJust be careful. Sometimes Pok\emon will attack you!"))
     release
 }
 

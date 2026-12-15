@@ -6578,11 +6578,12 @@ enum Species GetSpeciesPreEvolution(enum Species species)
 
 bool8 IsSpeciesFullyEvolved(void)
 {
-    u16 species = gSpecialVar_Result;
+    u16 species = GetMonData(&gParties[B_TRAINER_PLAYER][gSpecialVar_0x8004], MON_DATA_SPECIES);
     
     if (GetSpeciesPreEvolution(species) != SPECIES_NONE && GetSpeciesEvolutions(species) == NULL)
         return TRUE;
-    return FALSE;
+    else
+        return FALSE;
 }
 
 void UpdateDaysPassedSinceFormChange(u16 days)

@@ -9,10 +9,10 @@ ProdemiaCity_House3_EventScript_WiseMan::
 	faceplayer
 # 7 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	goto_if_unset FLAG_RECEIVED_WISE_GLASSES_FROM_MAN, ProdemiaCity_House3_EventScript_WiseMan_2
-# 22 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 25 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	msgbox ProdemiaCity_House3_EventScript_WiseMan_Text_3
 ProdemiaCity_House3_EventScript_WiseMan_1:
-# 24 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 27 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	release
 	return
 
@@ -24,20 +24,26 @@ ProdemiaCity_House3_EventScript_WiseMan_2:
 # 10 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	waitstate
 # 11 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+	compare VAR_0x8004, PARTY_SLOT_CANCEL
+	goto_if_eq ProdemiaCity_House3_EventScript_WiseMan_6
+# 14 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	specialvar VAR_RESULT, IsSpeciesFullyEvolved
-# 12 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 15 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq ProdemiaCity_House3_EventScript_WiseMan_5
-# 18 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+	goto_if_eq ProdemiaCity_House3_EventScript_WiseMan_8
+# 21 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	msgbox ProdemiaCity_House3_EventScript_WiseMan_Text_2
 	goto ProdemiaCity_House3_EventScript_WiseMan_1
 
-ProdemiaCity_House3_EventScript_WiseMan_5:
-# 13 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+ProdemiaCity_House3_EventScript_WiseMan_6:
+	end
+
+ProdemiaCity_House3_EventScript_WiseMan_8:
+# 16 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	msgbox ProdemiaCity_House3_EventScript_WiseMan_Text_1
-# 14 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 17 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	giveitem ITEM_WISE_GLASSES, 1
-# 15 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 18 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	setflag FLAG_RECEIVED_WISE_GLASSES_FROM_MAN
 	goto ProdemiaCity_House3_EventScript_WiseMan_1
 
@@ -57,20 +63,20 @@ ProdemiaCity_House3_EventScript_WiseMan_Text_0:
 	.string "special.$"
 
 ProdemiaCity_House3_EventScript_WiseMan_Text_1:
-# 13 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 16 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	.string "Ah, this Pokémon appears to have fully\n"
 	.string "embraced change!\p"
 	.string "Take this as a reward for your\n"
 	.string "open-mindedness.$"
 
 ProdemiaCity_House3_EventScript_WiseMan_Text_2:
-# 18 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 21 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	.string "Hm, this Pokémon does not seem to have\n"
 	.string "embraced change.\p"
 	.string "Come back and show me one that has.$"
 
 ProdemiaCity_House3_EventScript_WiseMan_Text_3:
-# 22 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
+# 25 "data/maps/ProdemiaCity_House3_Frlg/scripts.pory"
 	.string "The only constant in life is change.\p"
 	.string "Embrace this fact, and you will find\n"
 	.string "peace.$"

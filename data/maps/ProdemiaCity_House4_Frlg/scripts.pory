@@ -4,7 +4,7 @@ mapscripts ProdemiaCity_House4_Frlg_MapScripts {
 script ProdemiaCity_House4_EventScript_Mother {
     lock
     faceplayer
-    msgbox(format("I can't get him to stop pretending to be a Gurdurr.\pHe keeps carrying stuff over his head and grunting."))
+    msgbox(format("My son claims he wants to be a Gurdurr when he grows up...\pHe won't stop carrying stuff over his head and grunting."))
     release
 }
 
