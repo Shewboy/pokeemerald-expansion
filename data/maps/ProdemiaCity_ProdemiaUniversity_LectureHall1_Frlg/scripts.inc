@@ -99,6 +99,8 @@ ProdemiaUniversity_EventScript_MaleStudent2::
 # 22 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall1_Frlg/scripts.pory"
 ProdemiaUniversity_EventScript_Professor_Movement_0:
 # 22 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall1_Frlg/scripts.pory"
+	face_up
+# 22 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall1_Frlg/scripts.pory"
 	emote_question_mark
 # 22 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall1_Frlg/scripts.pory"
 	delay_16

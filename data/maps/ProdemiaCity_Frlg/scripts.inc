@@ -139,7 +139,7 @@ ProdemiaCity_EventScript_Thief_1:
 # 91 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	applymovement 24, ProdemiaCity_EventScript_Thief_Movement_4
 # 92 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
+	waitmovement 24
 # 93 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	delay 40
 # 94 "data/maps/ProdemiaCity_Frlg/scripts.pory"
@@ -149,28 +149,30 @@ ProdemiaCity_EventScript_Thief_1:
 # 96 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	applymovement 24, ProdemiaCity_EventScript_Thief_Movement_6
 # 97 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
+	waitmovement 24
 # 98 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	trainerbattle_no_intro TRAINER_UMBRA_CLAN_F_PRODEMIA, ProdemiaCity_EventScript_Thief_Text_2
+	setvar VAR_LAST_TALKED, 24
 # 99 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_Thief_Text_3
+	trainerbattle_no_intro TRAINER_UMBRA_CLAN_F_PRODEMIA, ProdemiaCity_EventScript_Thief_Text_2
 # 100 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	closemessage
+	msgbox ProdemiaCity_EventScript_Thief_Text_3
 # 101 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 24, ProdemiaCity_EventScript_Thief_Movement_7
+	closemessage
 # 102 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
+	applymovement 24, ProdemiaCity_EventScript_Thief_Movement_7
 # 103 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	playse SE_EXIT
+	waitmovement 24
 # 104 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	removeobject 24
+	playse SE_EXIT
 # 105 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	fadedefaultbgm
+	removeobject 24
 # 106 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	delay 40
+	fadedefaultbgm
 # 107 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setvar VAR_PRODEMIA_CITY_STATE, 2
+	delay 40
 # 108 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setvar VAR_PRODEMIA_CITY_STATE, 2
+# 109 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	goto ProdemiaCity_EventScript_ReceivePokedex
 	return
 
@@ -196,581 +198,581 @@ ProdemiaCity_EventScript_Thief_6:
 
 
 ProdemiaCity_EventScript_ReceivePokedex::
-# 112 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_0
 # 113 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	closemessage
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_0
 # 114 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	addobject 25
+	closemessage
 # 115 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	addobject 26
+	addobject 25
 # 116 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement LOCALID_PLAYER, ProdemiaCity_EventScript_Thief_Movement_5
+	addobject 26
 # 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 25, ProdemiaCity_EventScript_ReceivePokedex_Movement_0
+	applymovement LOCALID_PLAYER, ProdemiaCity_EventScript_Thief_Movement_5
 # 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 26, ProdemiaCity_EventScript_ReceivePokedex_Movement_1
+	applymovement 25, ProdemiaCity_EventScript_ReceivePokedex_Movement_0
 # 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
+	applymovement 26, ProdemiaCity_EventScript_ReceivePokedex_Movement_1
 # 120 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_1
+	waitmovement
 # 121 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	closemessage
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_1
 # 122 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	call Common_EventScript_OutOfCenterPartyHeal
+	closemessage
 # 123 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_2
+	call Common_EventScript_OutOfCenterPartyHeal
 # 124 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 26, ProdemiaCity_EventScript_UmbraGruntM_Movement_0
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_2
 # 125 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
-# 126 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_3
-# 127 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 25, ProdemiaCity_EventScript_UmbraGruntF_Movement_0
-# 128 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
-# 129 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_4
-# 130 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 25, ProdemiaCity_EventScript_Thief_Movement_1
-# 131 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 26, ProdemiaCity_EventScript_Thief_Movement_1
-# 132 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
-# 133 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_5
-# 134 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	playfanfare MUS_OBTAIN_ITEM
-# 135 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_6
-# 136 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmessage
-# 137 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitfanfare
-# 138 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setflag FLAG_SYS_POKEDEX_GET
-# 139 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_7
-# 140 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 25, ProdemiaCity_EventScript_UmbraGruntF_Movement_0
-# 141 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	applymovement 26, ProdemiaCity_EventScript_UmbraGruntM_Movement_0
-# 142 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_8
-# 143 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	playfanfare MUS_OBTAIN_ITEM
-# 144 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_9
-# 145 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmessage
-# 146 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitfanfare
-# 147 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_10
-# 148 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_11
-# 149 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 25, ProdemiaCity_EventScript_Thief_Movement_1
-# 150 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 126 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	waitmovement
-# 151 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_12
-# 152 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_13
-# 153 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 26, ProdemiaCity_EventScript_Thief_Movement_1
-# 154 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
-# 155 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_14
-# 156 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 127 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_3
+# 128 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	applymovement 25, ProdemiaCity_EventScript_UmbraGruntF_Movement_0
-# 157 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 129 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	waitmovement
-# 158 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_15
-# 159 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 130 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_4
+# 131 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	applymovement 25, ProdemiaCity_EventScript_Thief_Movement_1
+# 132 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 26, ProdemiaCity_EventScript_Thief_Movement_1
+# 133 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitmovement
+# 134 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_5
+# 135 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 136 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_6
+# 137 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitmessage
+# 138 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitfanfare
+# 139 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setflag FLAG_SYS_POKEDEX_GET
+# 140 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_7
+# 141 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 25, ProdemiaCity_EventScript_UmbraGruntF_Movement_0
+# 142 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 26, ProdemiaCity_EventScript_UmbraGruntM_Movement_0
+# 143 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_8
+# 144 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 145 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_9
+# 146 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitmessage
+# 147 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitfanfare
+# 148 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_10
+# 149 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_11
+# 150 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 25, ProdemiaCity_EventScript_Thief_Movement_1
+# 151 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitmovement
+# 152 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_12
+# 153 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_13
+# 154 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 26, ProdemiaCity_EventScript_Thief_Movement_1
+# 155 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitmovement
+# 156 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_14
+# 157 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 25, ProdemiaCity_EventScript_UmbraGruntF_Movement_0
+# 158 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitmovement
+# 159 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_15
 # 160 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
+	applymovement 25, ProdemiaCity_EventScript_Thief_Movement_1
 # 161 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_16
+	waitmovement
 # 162 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_17
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_16
 # 163 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	closemessage
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_17
 # 164 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 26, ProdemiaCity_EventScript_ReceivePokedex_Movement_2
-# 165 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	waitmovement
-# 166 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	playse SE_EXIT
-# 167 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	removeobject 26
-# 168 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	delay 40
-# 169 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_18
-# 170 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	closemessage
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	applymovement 25, ProdemiaCity_EventScript_ReceivePokedex_Movement_3
-# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 165 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 26, ProdemiaCity_EventScript_ReceivePokedex_Movement_2
+# 166 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	waitmovement
-# 173 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	removeobject 25
-# 174 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setvar VAR_PRODEMIA_CITY_STATE, 3
-# 175 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 167 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	playse SE_EXIT
+# 168 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	removeobject 26
+# 169 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	delay 40
+# 170 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ReceivePokedex_Text_18
+# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	closemessage
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	applymovement 25, ProdemiaCity_EventScript_ReceivePokedex_Movement_3
+# 173 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	waitmovement
+# 174 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	removeobject 25
+# 175 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setvar VAR_PRODEMIA_CITY_STATE, 3
 # 176 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	delay 40
+# 177 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	releaseall
 	return
 
 
 ProdemiaCity_OnLoad::
-# 180 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 181 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	goto_if_set FLAG_BADGE03_GET, ProdemiaCity_OnLoad_1
 	return
 
 ProdemiaCity_OnLoad_1:
-# 182 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 32, 33, METATILE_ProdemiaCity_TanBrick, FALSE
 # 183 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 33, 33, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 32, 33, METATILE_ProdemiaCity_TanBrick, FALSE
 # 184 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 34, 33, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 33, 33, METATILE_ProdemiaCity_TanBrick, FALSE
 # 185 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 32, 32, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 34, 33, METATILE_ProdemiaCity_TanBrick, FALSE
 # 186 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 33, 32, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 32, 32, METATILE_ProdemiaCity_TanBrick, FALSE
 # 187 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 34, 32, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 33, 32, METATILE_ProdemiaCity_TanBrick, FALSE
 # 188 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 34, 31, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 34, 32, METATILE_ProdemiaCity_TanBrick, FALSE
 # 189 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 33, 29, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 34, 31, METATILE_ProdemiaCity_TanBrick, FALSE
 # 190 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 34, 29, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 33, 29, METATILE_ProdemiaCity_TanBrick, FALSE
 # 191 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 33, 28, METATILE_ProdemiaCity_TanBrick, FALSE
+	setmetatile 34, 29, METATILE_ProdemiaCity_TanBrick, FALSE
 # 192 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setmetatile 33, 28, METATILE_ProdemiaCity_TanBrick, FALSE
+# 193 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 34, 28, METATILE_ProdemiaCity_TanBrick, FALSE
-# 194 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 41, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 195 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 42, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
+	setmetatile 41, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 196 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 43, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
+	setmetatile 42, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 197 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 44, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
+	setmetatile 43, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 198 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 45, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
+	setmetatile 44, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 199 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 46, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
+	setmetatile 45, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 200 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 47, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
+	setmetatile 46, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 201 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 48, 30, METATILE_ProdemiaCity_PokeMall_RightWindow, TRUE
+	setmetatile 47, 30, METATILE_ProdemiaCity_PokeMall_CenterWindow, TRUE
 # 202 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setmetatile 48, 30, METATILE_ProdemiaCity_PokeMall_RightWindow, TRUE
+# 203 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 49, 30, METATILE_ProdemiaCity_PokeMall_RightWall, TRUE
-# 204 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 35, 29, METATILE_ProdemiaCity_PokeMall_LeftWall_Top, TRUE
 # 205 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 36, 29, METATILE_ProdemiaCity_PokeMall_LeftWindow_Top, TRUE
+	setmetatile 35, 29, METATILE_ProdemiaCity_PokeMall_LeftWall_Top, TRUE
 # 206 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 37, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 36, 29, METATILE_ProdemiaCity_PokeMall_LeftWindow_Top, TRUE
 # 207 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 38, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 37, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 208 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 39, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 38, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 209 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 40, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 39, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 210 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 41, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 40, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 211 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 42, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 41, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 212 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 43, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 42, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 213 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 44, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 43, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 214 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 45, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 44, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 215 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 46, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 45, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 216 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 47, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
+	setmetatile 46, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 217 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 48, 29, METATILE_ProdemiaCity_PokeMall_RightWindow_Top, TRUE
+	setmetatile 47, 29, METATILE_ProdemiaCity_PokeMall_CenterWindow_Top, TRUE
 # 218 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setmetatile 48, 29, METATILE_ProdemiaCity_PokeMall_RightWindow_Top, TRUE
+# 219 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 49, 29, METATILE_ProdemiaCity_PokeMall_RightWall_Top, TRUE
-# 220 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 35, 28, METATILE_ProdemiaCity_PokeMall_LeftRoof_Bottom, TRUE
 # 221 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 36, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
+	setmetatile 35, 28, METATILE_ProdemiaCity_PokeMall_LeftRoof_Bottom, TRUE
 # 222 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 37, 28, METATILE_ProdemiaCity_PokeMall_LeftSky_Bottom, TRUE
+	setmetatile 36, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
 # 223 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 38, 28, METATILE_ProdemiaCity_PokeMall_CenterSky_Bottom, TRUE
+	setmetatile 37, 28, METATILE_ProdemiaCity_PokeMall_LeftSky_Bottom, TRUE
 # 224 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 39, 28, METATILE_ProdemiaCity_PokeMall_RightSky_Bottom, TRUE
+	setmetatile 38, 28, METATILE_ProdemiaCity_PokeMall_CenterSky_Bottom, TRUE
 # 225 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 40, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
+	setmetatile 39, 28, METATILE_ProdemiaCity_PokeMall_RightSky_Bottom, TRUE
 # 226 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 41, 28, METATILE_ProdemiaCity_PokeMall_LeftSky_Bottom, TRUE
+	setmetatile 40, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
 # 227 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 42, 28, METATILE_ProdemiaCity_PokeMall_CenterSky_Bottom, TRUE
+	setmetatile 41, 28, METATILE_ProdemiaCity_PokeMall_LeftSky_Bottom, TRUE
 # 228 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 43, 28, METATILE_ProdemiaCity_PokeMall_RightSky_Bottom, TRUE
+	setmetatile 42, 28, METATILE_ProdemiaCity_PokeMall_CenterSky_Bottom, TRUE
 # 229 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 44, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
+	setmetatile 43, 28, METATILE_ProdemiaCity_PokeMall_RightSky_Bottom, TRUE
 # 230 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 45, 28, METATILE_ProdemiaCity_PokeMall_LeftSky_Bottom, TRUE
+	setmetatile 44, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
 # 231 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 46, 28, METATILE_ProdemiaCity_PokeMall_CenterSky_Bottom, TRUE
+	setmetatile 45, 28, METATILE_ProdemiaCity_PokeMall_LeftSky_Bottom, TRUE
 # 232 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 47, 28, METATILE_ProdemiaCity_PokeMall_RightSky_Bottom, TRUE
+	setmetatile 46, 28, METATILE_ProdemiaCity_PokeMall_CenterSky_Bottom, TRUE
 # 233 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 48, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
+	setmetatile 47, 28, METATILE_ProdemiaCity_PokeMall_RightSky_Bottom, TRUE
 # 234 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setmetatile 48, 28, METATILE_ProdemiaCity_PokeMall_CenterRoof_Bottom, TRUE
+# 235 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 49, 28, METATILE_ProdemiaCity_PokeMall_RightRoof_Bottom, TRUE
-# 236 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 35, 27, METATILE_ProdemiaCity_PokeMall_LeftRoof_Middle, TRUE
 # 237 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 36, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
+	setmetatile 35, 27, METATILE_ProdemiaCity_PokeMall_LeftRoof_Middle, TRUE
 # 238 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 37, 27, METATILE_ProdemiaCity_PokeMall_LeftSky_Middle, TRUE
+	setmetatile 36, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
 # 239 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 38, 27, METATILE_ProdemiaCity_PokeMall_CenterSky_Middle, TRUE
+	setmetatile 37, 27, METATILE_ProdemiaCity_PokeMall_LeftSky_Middle, TRUE
 # 240 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 39, 27, METATILE_ProdemiaCity_PokeMall_RightSky_Middle, TRUE
+	setmetatile 38, 27, METATILE_ProdemiaCity_PokeMall_CenterSky_Middle, TRUE
 # 241 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 40, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
+	setmetatile 39, 27, METATILE_ProdemiaCity_PokeMall_RightSky_Middle, TRUE
 # 242 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 41, 27, METATILE_ProdemiaCity_PokeMall_LeftSky_Middle, TRUE
+	setmetatile 40, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
 # 243 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 42, 27, METATILE_ProdemiaCity_PokeMall_CenterSky_Middle, TRUE
+	setmetatile 41, 27, METATILE_ProdemiaCity_PokeMall_LeftSky_Middle, TRUE
 # 244 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 43, 27, METATILE_ProdemiaCity_PokeMall_RightSky_Middle, TRUE
+	setmetatile 42, 27, METATILE_ProdemiaCity_PokeMall_CenterSky_Middle, TRUE
 # 245 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 44, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
+	setmetatile 43, 27, METATILE_ProdemiaCity_PokeMall_RightSky_Middle, TRUE
 # 246 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 45, 27, METATILE_ProdemiaCity_PokeMall_LeftSky_Middle, TRUE
+	setmetatile 44, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
 # 247 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 46, 27, METATILE_ProdemiaCity_PokeMall_CenterSky_Middle, TRUE
+	setmetatile 45, 27, METATILE_ProdemiaCity_PokeMall_LeftSky_Middle, TRUE
 # 248 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 47, 27, METATILE_ProdemiaCity_PokeMall_RightSky_Middle, TRUE
+	setmetatile 46, 27, METATILE_ProdemiaCity_PokeMall_CenterSky_Middle, TRUE
 # 249 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 48, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
+	setmetatile 47, 27, METATILE_ProdemiaCity_PokeMall_RightSky_Middle, TRUE
 # 250 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setmetatile 48, 27, METATILE_ProdemiaCity_PokeMall_CenterRoof_Middle, TRUE
+# 251 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 49, 27, METATILE_ProdemiaCity_PokeMall_RightRoof_Middle, TRUE
-# 252 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 35, 26, METATILE_ProdemiaCity_PokeMall_LeftRoof_Top, FALSE
 # 253 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 36, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
+	setmetatile 35, 26, METATILE_ProdemiaCity_PokeMall_LeftRoof_Top, FALSE
 # 254 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 37, 26, METATILE_ProdemiaCity_PokeMall_LeftSky_Top, FALSE
+	setmetatile 36, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
 # 255 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 38, 26, METATILE_ProdemiaCity_PokeMall_CenterSky_Top, FALSE
+	setmetatile 37, 26, METATILE_ProdemiaCity_PokeMall_LeftSky_Top, FALSE
 # 256 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 39, 26, METATILE_ProdemiaCity_PokeMall_RightSky_Top, FALSE
+	setmetatile 38, 26, METATILE_ProdemiaCity_PokeMall_CenterSky_Top, FALSE
 # 257 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 40, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
+	setmetatile 39, 26, METATILE_ProdemiaCity_PokeMall_RightSky_Top, FALSE
 # 258 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 41, 26, METATILE_ProdemiaCity_PokeMall_LeftSky_Top, FALSE
+	setmetatile 40, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
 # 259 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 42, 26, METATILE_ProdemiaCity_PokeMall_CenterSky_Top, FALSE
+	setmetatile 41, 26, METATILE_ProdemiaCity_PokeMall_LeftSky_Top, FALSE
 # 260 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 43, 26, METATILE_ProdemiaCity_PokeMall_RightSky_Top, FALSE
+	setmetatile 42, 26, METATILE_ProdemiaCity_PokeMall_CenterSky_Top, FALSE
 # 261 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 44, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
+	setmetatile 43, 26, METATILE_ProdemiaCity_PokeMall_RightSky_Top, FALSE
 # 262 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 45, 26, METATILE_ProdemiaCity_PokeMall_LeftSky_Top, FALSE
+	setmetatile 44, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
 # 263 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 46, 26, METATILE_ProdemiaCity_PokeMall_CenterSky_Top, FALSE
+	setmetatile 45, 26, METATILE_ProdemiaCity_PokeMall_LeftSky_Top, FALSE
 # 264 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 47, 26, METATILE_ProdemiaCity_PokeMall_RightSky_Top, FALSE
+	setmetatile 46, 26, METATILE_ProdemiaCity_PokeMall_CenterSky_Top, FALSE
 # 265 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 48, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
+	setmetatile 47, 26, METATILE_ProdemiaCity_PokeMall_RightSky_Top, FALSE
 # 266 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setmetatile 48, 26, METATILE_ProdemiaCity_PokeMall_CenterRoof_Top, FALSE
+# 267 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 49, 26, METATILE_ProdemiaCity_PokeMall_RightRoof_Top, FALSE
-# 269 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 270 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 44, 22, METATILE_ProdemiaCity_PokeMart_ClosedDoor, TRUE
-# 272 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	setmetatile 39, 33, METATILE_ProdemiaCity_SilphCoDoor, TRUE
 # 273 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	setmetatile 39, 33, METATILE_ProdemiaCity_SilphCoDoor, TRUE
+# 274 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setmetatile 45, 33, METATILE_ProdemiaCity_SilphCoDoor, TRUE
-# 275 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 276 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	special DrawWholeMapView
 	return
 
 
 ProdemiaCity_EventScript_ProdemiaUniversitySign::
-# 283 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 284 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_ProdemiaUniversitySign_Text_0, MSGBOX_SIGN
+	lock
 # 285 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_ProdemiaUniversitySign_Text_0, MSGBOX_SIGN
+# 286 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 ProdemiaCity_EventScript_PokeMallSign::
-# 289 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 290 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	lock
+# 291 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	goto_if_set FLAG_BADGE03_GET, ProdemiaCity_EventScript_PokeMallSign_2
-# 294 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 295 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	msgbox ProdemiaCity_EventScript_PokeMallSign_Text_1, MSGBOX_SIGN
 ProdemiaCity_EventScript_PokeMallSign_1:
-# 296 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 297 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 ProdemiaCity_EventScript_PokeMallSign_2:
-# 291 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 292 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	msgbox ProdemiaCity_EventScript_PokeMallSign_Text_0, MSGBOX_SIGN
 	goto ProdemiaCity_EventScript_PokeMallSign_1
 
 
 ProdemiaCity_EventScript_PokeMartSign::
-# 300 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 301 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	goto_if_set FLAG_BADGE03_GET, ProdemiaCity_EventScript_PokeMartSign_1
 	return
 
 ProdemiaCity_EventScript_PokeMartSign_1:
-# 301 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 302 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_PokeMartSign_Text_0, MSGBOX_SIGN
+	lock
 # 303 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_PokeMartSign_Text_0, MSGBOX_SIGN
+# 304 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 ProdemiaCity_EventScript_CitySign::
-# 308 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 309 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_CitySign_Text_0, MSGBOX_SIGN
+	lock
 # 310 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_CitySign_Text_0, MSGBOX_SIGN
+# 311 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 ProdemiaCity_EventScript_DormSign::
-# 314 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 315 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox ProdemiaCity_EventScript_DormSign_Text_0, MSGBOX_SIGN
+	lock
 # 316 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox ProdemiaCity_EventScript_DormSign_Text_0, MSGBOX_SIGN
+# 317 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Contractor1::
-# 324 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 325 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 326 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_Contractor1_Text_0
+	faceplayer
 # 327 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_Contractor1_Text_0
+# 328 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Contractor2::
-# 331 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 332 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 333 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_Contractor2_Text_0
+	faceplayer
 # 334 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_Contractor2_Text_0
+# 335 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Contractor3::
-# 338 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 339 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 340 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_Contractor3_Text_0
+	faceplayer
 # 341 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_Contractor3_Text_0
+# 342 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Contractor4::
-# 345 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 346 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 347 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_Contractor4_Text_0
+	faceplayer
 # 348 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_Contractor4_Text_0
+# 349 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Gurdurr::
-# 352 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 353 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 354 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	playmoncry SPECIES_GURDURR, CRY_MODE_NORMAL
+	faceplayer
 # 355 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_Gurdurr_Text_0
+	playmoncry SPECIES_GURDURR, CRY_MODE_NORMAL
 # 356 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_Gurdurr_Text_0
+# 357 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Man::
-# 360 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 361 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 362 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_Man_Text_0
+	faceplayer
 # 363 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_Man_Text_0
+# 364 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_WomanWest::
-# 367 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 368 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 369 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_WomanWest_Text_0
+	faceplayer
 # 370 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_WomanWest_Text_0
+# 371 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_WomanEast::
-# 374 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 375 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 376 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_WomanEast_Text_0
+	faceplayer
 # 377 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_WomanEast_Text_0
+# 378 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_TrashcanGuy::
-# 381 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 382 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 383 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_TrashcanGuy_Text_0
+	faceplayer
 # 384 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_TrashcanGuy_Text_0
+# 385 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_LittleGirl::
-# 388 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 389 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 390 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_LittleGirl_Text_0
+	faceplayer
 # 391 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_LittleGirl_Text_0
+# 392 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_BaldingMan::
-# 395 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 396 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 397 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_BaldingMan_Text_0
+	faceplayer
 # 398 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_BaldingMan_Text_0
+# 399 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Lass::
-# 402 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 403 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 404 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_Lass_Text_0
+	faceplayer
 # 405 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_Lass_Text_0
+# 406 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_WomanSouth::
-# 409 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 410 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	faceplayer
+	lock
 # 411 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	msgbox EventScript_ProdemiaCity_WomanSouth_Text_0
+	faceplayer
 # 412 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	msgbox EventScript_ProdemiaCity_WomanSouth_Text_0
+# 413 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 
 EventScript_ProdemiaCity_Trashcan1::
-# 420 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 421 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	lock
+# 422 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	compare VAR_TEMP_0, FALSE
 	goto_if_eq EventScript_ProdemiaCity_Trashcan1_2
-# 428 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 429 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	msgbox EventScript_ProdemiaCity_Trashcan1_Text_0
 EventScript_ProdemiaCity_Trashcan1_1:
-# 430 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 431 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 EventScript_ProdemiaCity_Trashcan1_2:
-# 422 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	call Common_EventScript_TrashcanEncounter
 # 423 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	call Common_EventScript_TrashcanEncounter
+# 424 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq EventScript_ProdemiaCity_Trashcan1_5
 	goto EventScript_ProdemiaCity_Trashcan1_1
 
 EventScript_ProdemiaCity_Trashcan1_5:
-# 424 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 425 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setvar VAR_TEMP_0, TRUE
 	goto EventScript_ProdemiaCity_Trashcan1_1
 
 
 EventScript_ProdemiaCity_Trashcan2::
-# 434 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	lock
 # 435 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	lock
+# 436 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	compare VAR_TEMP_1, FALSE
 	goto_if_eq EventScript_ProdemiaCity_Trashcan2_2
-# 440 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 441 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	msgbox EventScript_ProdemiaCity_Trashcan1_Text_0
 EventScript_ProdemiaCity_Trashcan2_1:
-# 442 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 443 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	release
 	return
 
 EventScript_ProdemiaCity_Trashcan2_2:
-# 436 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	call Common_EventScript_TrashcanEncounter
 # 437 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+	call Common_EventScript_TrashcanEncounter
+# 438 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	setvar VAR_TEMP_1, TRUE
 	goto EventScript_ProdemiaCity_Trashcan2_1
 
@@ -837,97 +839,97 @@ ProdemiaCity_EventScript_Thief_Movement_6:
 	walk_right
 	step_end
 
-# 101 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 102 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 ProdemiaCity_EventScript_Thief_Movement_7:
-# 101 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 102 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
 	step_end
 
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 ProdemiaCity_EventScript_ReceivePokedex_Movement_0:
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_up
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_up
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_up
-# 117 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	face_left
 	step_end
 
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 ProdemiaCity_EventScript_ReceivePokedex_Movement_1:
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_up
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_up
-# 118 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 119 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	face_left
 	step_end
 
-# 164 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 165 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 ProdemiaCity_EventScript_ReceivePokedex_Movement_2:
-# 164 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 165 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 164 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 165 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
-# 164 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 165 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_up
-# 164 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 165 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_left
 	step_end
 
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 ProdemiaCity_EventScript_ReceivePokedex_Movement_3:
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_down
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_down
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_down
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_right
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_right
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_right
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_right
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_right
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_right
-# 171 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 172 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	walk_right
 	step_end
 
@@ -963,11 +965,11 @@ ProdemiaCity_EventScript_Thief_Text_1:
 	.string "fight is what you'll get!$"
 
 ProdemiaCity_EventScript_Thief_Text_2:
-# 98 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 99 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "What?! Impossible!$"
 
 ProdemiaCity_EventScript_Thief_Text_3:
-# 99 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 100 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Grrr, you're stronger than you look.\p"
 	.string "But you're too late. My partner has the\n"
 	.string "book, and he's long gone!\p"
@@ -975,69 +977,69 @@ ProdemiaCity_EventScript_Thief_Text_3:
 	.string "Meddoh is engulfed in darkness!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_0:
-# 112 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 113 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "{PLAYER}!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_1:
-# 120 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 121 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "SALLY: Are your Pokémon hurt?\p"
 	.string "Here, let me heal them.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_2:
-# 123 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 124 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: Judging by your expression, I\n"
 	.string "assume you couldn't get the book back.\p"
 	.string "Don't be hard on yourself, {PLAYER}. Your\n"
 	.string "bravery speaks volumes!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_3:
-# 126 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 127 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "SALLY: Professor, who was that hooded\n"
 	.string "thief? And why do they want that book?$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_4:
-# 129 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 130 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: I'm not sure, Sally. I can't say\n"
 	.string "I've even noticed a book like that in\l"
 	.string "the library.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_5:
-# 133 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 134 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: Regardless! {PLAYER}, I've just\n"
 	.string "met you, but your actions today have\l"
 	.string "proven to me that you are more than\l"
 	.string "deserving of this.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_6:
-# 135 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 136 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Received the Pokédex!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_7:
-# 139 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 140 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "SALLY: Wow, a real Pokédex!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_8:
-# 142 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 143 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: Sally, I stand by what I said\n"
 	.string "earlier. You're ready to embark on a\l"
 	.string "journey of your own. You take one as\l"
 	.string "well.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_9:
-# 144 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 145 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Sally received the Pokédex!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_10:
-# 147 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 148 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "SALLY: Th-thank you, Professor! I'll\n"
 	.string "make you proud!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_11:
-# 148 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 149 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: You already have, my dear!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_12:
-# 151 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 152 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: My mission to you both is to\n"
 	.string "record as much information on Pokémon\l"
 	.string "as you can.\p"
@@ -1047,11 +1049,11 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_12:
 	.string "support each other when you can.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_13:
-# 152 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 153 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "SALLY: We will, Professor!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_14:
-# 155 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 156 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "SALLY: {PLAYER}, I've read that one of\n"
 	.string "the best ways to learn about Pokémon is\l"
 	.string "through battling.\p"
@@ -1060,25 +1062,25 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_14:
 	.string "rivals!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_15:
-# 158 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 159 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: That's a wonderful idea, Sally!\n"
 	.string "Nothing like a little friendly\l"
 	.string "competition to keep you motivated.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_16:
-# 161 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 162 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "While we're on the subject, you can also\n"
 	.string "take on the Meddoh League. The first\l"
 	.string "gym is just to the west of here, in\l"
 	.string "Grodeo Town.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_17:
-# 162 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 163 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "SALLY: Sounds like a plan! Come to\n"
 	.string "Route 2 once you're ready, {PLAYER}!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_18:
-# 169 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 170 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "HOLLY: I've never seen her so excited!\p"
 	.string "{PLAYER}, do watch out for her, will you?\n"
 	.string "She's a smart girl, but a bit sheltered.\p"
@@ -1089,85 +1091,85 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_18:
 	.string "accomplishments!$"
 
 ProdemiaCity_EventScript_ProdemiaUniversitySign_Text_0:
-# 284 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 285 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Prodemia University\l"
 	.string "“The brightest minds in Meddoh.”$"
 
 ProdemiaCity_EventScript_PokeMallSign_Text_0:
-# 291 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 292 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "NOW OPEN!\l"
 	.string "The Prodemia Poké Mall!\p"
 	.string "Shop til you drop!$"
 
 ProdemiaCity_EventScript_PokeMallSign_Text_1:
-# 294 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 295 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "COMING SOON!\l"
 	.string "The Prodemia Poké Mall!\p"
 	.string "Shop til you drop!$"
 
 ProdemiaCity_EventScript_PokeMartSign_Text_0:
-# 302 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 303 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "PERMANENTLY CLOSED\p"
 	.string "Thank you to our dedicated customers!$"
 
 ProdemiaCity_EventScript_CitySign_Text_0:
-# 309 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 310 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Prodemia City\l"
 	.string "“Always moving forward.”$"
 
 ProdemiaCity_EventScript_DormSign_Text_0:
-# 315 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 316 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Prodemia University Dormitories$"
 
 EventScript_ProdemiaCity_Contractor1_Text_0:
-# 326 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 327 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "You don't have a hard hat? Be careful!$"
 
 EventScript_ProdemiaCity_Contractor2_Text_0:
-# 333 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 334 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "These steel girders are called “I”\n"
 	.string "beams because of their shape.\p"
 	.string "I wonder if they have beams for the\n"
 	.string "other letters of the alphabet?$"
 
 EventScript_ProdemiaCity_Contractor3_Text_0:
-# 340 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 341 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Working in construction is great!\p"
 	.string "I get to literally make my mark on the\n"
 	.string "world.$"
 
 EventScript_ProdemiaCity_Contractor4_Text_0:
-# 347 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 348 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "What? No, the mall won't be completed\n"
 	.string "for a while.\p"
 	.string "The Poké Mart is still open, though.$"
 
 EventScript_ProdemiaCity_Gurdurr_Text_0:
-# 355 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 356 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Gurr!$"
 
 EventScript_ProdemiaCity_Man_Text_0:
-# 362 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 363 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "You came from Shaydwell Town? I heard\n"
 	.string "it's quaint there.\p"
 	.string "But I like the hustle and bustle. That's\n"
 	.string "why I moved to Prodemia.$"
 
 EventScript_ProdemiaCity_WomanWest_Text_0:
-# 369 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 370 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Prodemia used to be a slow, quiet town\n"
 	.string "before the University got so big.\p"
 	.string "Now I can barely hear myself think!$"
 
 EventScript_ProdemiaCity_WomanEast_Text_0:
-# 376 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 377 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "You look like a Pokémon Trainer. Have\n"
 	.string "you met Professor Holly?\p"
 	.string "I've heard she's looking for someone to\n"
 	.string "help with her research.$"
 
 EventScript_ProdemiaCity_TrashcanGuy_Text_0:
-# 383 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 384 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "I wasn't trash picking, I swear!\p"
 	.string ".....\l"
 	.string "Alright, you got me.\p"
@@ -1177,29 +1179,29 @@ EventScript_ProdemiaCity_TrashcanGuy_Text_0:
 	.string "attack you!$"
 
 EventScript_ProdemiaCity_LittleGirl_Text_0:
-# 390 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 391 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "College sounds like so much fun! It's\n"
 	.string "like school but with more play time.$"
 
 EventScript_ProdemiaCity_BaldingMan_Text_0:
-# 397 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 398 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "Prodemia City doesn't have a Gym\n"
 	.string "Leader.\p"
 	.string "I guess all the college students are\n"
 	.string "too bookish for that kind of thing.$"
 
 EventScript_ProdemiaCity_Lass_Text_0:
-# 404 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 405 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "I'm a huge shopper, so I'm super excited\n"
 	.string "for the new Poké Mall to be built!$"
 
 EventScript_ProdemiaCity_WomanSouth_Text_0:
-# 411 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 412 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "I just got back from visiting a friend\n"
 	.string "in Silicraft City.\p"
 	.string "She owns an art studio that sells glass\n"
 	.string "flutes.$"
 
 EventScript_ProdemiaCity_Trashcan1_Text_0:
-# 428 "data/maps/ProdemiaCity_Frlg/scripts.pory"
+# 429 "data/maps/ProdemiaCity_Frlg/scripts.pory"
 	.string "There's a foul stench...$"

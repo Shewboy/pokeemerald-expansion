@@ -89,17 +89,18 @@ script ProdemiaCity_EventScript_Thief {
     msgbox(format("Hehehehe! Mother is sure to be pleased with us for stealing this."))
     playse(SE_PIN)
     applymovement(24, moves(emote_question_mark))
-    waitmovement
+    waitmovement(24)
     delay(40)
     applymovement(24, moves(face_right))
     msgbox(format("Hey! This doesn't concern you.\pThe motives of the Umbra Clan are far beyond what your puny brain can comprehend.\pBut you look like you came to fight, so a fight is what you'll get!"))
     applymovement(24, moves(walk_right))
-    waitmovement
+    waitmovement(24)
+    setvar(VAR_LAST_TALKED, 24)
     trainerbattle_no_intro(TRAINER_UMBRA_CLAN_F_PRODEMIA, format("What?! Impossible!"))
     msgbox(format("Grrr, you're stronger than you look.\pBut you're too late. My partner has the book, and he's long gone!\pThe Umbra Clan will not rest until Meddoh is engulfed in darkness!"))
     closemessage
     applymovement(24, moves(walk_left))
-    waitmovement
+    waitmovement(24)
     playse(SE_EXIT)
     removeobject(24)
     fadedefaultbgm
