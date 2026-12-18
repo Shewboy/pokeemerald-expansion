@@ -78,7 +78,8 @@
     "gMapGroup_IndoorShaydwell_Frlg",
     "gMapGroup_IndoorProdemia_Frlg",
     "gMapGroup_IndoorRoute2_SJ_Frlg",
-    "gMapGroup_IndoorRoute6_SJ_Frlg"
+    "gMapGroup_IndoorRoute6_SJ_Frlg",
+    "gMapGroup_IndoorRoute5_SJ_Frlg"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1202,5 +1203,8 @@
   ],
   "gMapGroup_IndoorRoute6_SJ_Frlg": [
     "Route6_SJ_WestEntrance_Frlg"
+  ],
+  "gMapGroup_IndoorRoute5_SJ_Frlg": [
+    "Route5_SJ_NorthEntrance_Frlg"
   ]
 }

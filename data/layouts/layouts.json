@@ -10579,6 +10579,19 @@
       "border_filepath": "data/layouts/Route6_SJ_WestEntrance_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/Route6_SJ_WestEntrance_Frlg/map.bin",
       "layout_version": "frlg"
+    },
+    {
+      "id": "LAYOUT_ROUTE5_SJ_NORTH_ENTRANCE_FRLG",
+      "name": "Route5_SJ_NorthEntrance_Frlg_Layout",
+      "width": 9,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_BuildingFrlg",
+      "secondary_tileset": "gTileset_GenericBuilding2",
+      "border_filepath": "data/layouts/Route5_SJ_NorthEntrance_Frlg/border.bin",
+      "blockdata_filepath": "data/layouts/Route5_SJ_NorthEntrance_Frlg/map.bin",
+      "layout_version": "frlg"
     }
   ]
 }

@@ -1,0 +1,20 @@
+mapscripts Route5_SJ_NorthEntrance_Frlg_MapScripts {
+}
+
+script Route5_SJ_NorthEntrance_EventScript_GuardTrigger {
+    lockall
+    faceplayer
+    msgbox(format("Yo! There's construction on Route 5, so this way is temporarily closed."))
+    closemessage
+    applymovement(LOCALID_PLAYER, moves(walk_up))
+    waitmovement
+    releaseall
+    closemessage
+}
+
+script Route5_SJ_NorthEntrance_EventScript_Guard {
+    lock
+    faceplayer
+    msgbox(format("Don't think that you can bribe me with tea!\pI'm not as gullible as those Kanto guards."))
+    release
+}
