@@ -1848,3 +1848,9 @@ Text_Yuck::
 	.include "data/maps/ProdemiaCity_ProdemiaUniversity_Lab_Frlg/scripts.inc"
 	.include "data/maps/ProdemiaCity_ProdemiaUniversity_Lab_Frlg/text.inc"
 	.include "data/scripts/bxpy.inc" 
+
+	.include "data/maps/Route2_SJ_EastEntrance_Frlg/scripts.inc"
+	.include "data/maps/Route2_SJ_EastEntrance_Frlg/text.inc"
+
+	.include "data/maps/Route6_SJ_WestEntrance_Frlg/scripts.inc"
+	.include "data/maps/Route6_SJ_WestEntrance_Frlg/text.inc"

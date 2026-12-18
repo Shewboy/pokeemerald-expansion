@@ -1642,6 +1642,12 @@
     {
       "id": "MAPSEC_PRODEMIA_CITY",
       "name": "PRODEMIA CITY"
+    },
+    {
+      "id": "MAPSEC_ROUTE_2_SJ"
+    },
+    {
+      "id": "MAPSEC_ROUTE_6_SJ"
     }
   ]
 }

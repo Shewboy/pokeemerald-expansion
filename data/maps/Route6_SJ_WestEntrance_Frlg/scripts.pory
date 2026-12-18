@@ -1,0 +1,9 @@
+mapscripts Route6_SJ_WestEntrance_Frlg_MapScripts {
+}
+
+script Route6_SJ_WestEntrance_EventScript_Guard {
+    lock
+    faceplayer
+    msgbox(format("The trek between Prodemia and Amusea is quite challenging, so most people opt to fly instead."))
+    release
+}

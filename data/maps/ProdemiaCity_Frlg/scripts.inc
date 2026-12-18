@@ -982,7 +982,7 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_0:
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_1:
 # 121 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "SALLY: Are your Pokémon hurt?\p"
+	.string "SARAH: Are your Pokémon hurt?\p"
 	.string "Here, let me heal them.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_2:
@@ -994,12 +994,12 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_2:
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_3:
 # 127 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "SALLY: Professor, who was that hooded\n"
+	.string "SARAH: Professor, who was that hooded\n"
 	.string "thief? And why do they want that book?$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_4:
 # 130 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "HOLLY: I'm not sure, Sally. I can't say\n"
+	.string "HOLLY: I'm not sure, Sarah. I can't say\n"
 	.string "I've even noticed a book like that in\l"
 	.string "the library.$"
 
@@ -1016,22 +1016,22 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_6:
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_7:
 # 140 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "SALLY: Wow, a real Pokédex!$"
+	.string "SARAH: Wow, a real Pokédex!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_8:
 # 143 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "HOLLY: Sally, I stand by what I said\n"
+	.string "HOLLY: Sarah, I stand by what I said\n"
 	.string "earlier. You're ready to embark on a\l"
 	.string "journey of your own. You take one as\l"
 	.string "well.$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_9:
 # 145 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "Sally received the Pokédex!$"
+	.string "Sarah received the Pokédex!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_10:
 # 148 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "SALLY: Th-thank you, Professor! I'll\n"
+	.string "SARAH: Th-thank you, Professor! I'll\n"
 	.string "make you proud!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_11:
@@ -1050,11 +1050,11 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_12:
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_13:
 # 153 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "SALLY: We will, Professor!$"
+	.string "SARAH: We will, Professor!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_14:
 # 156 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "SALLY: {PLAYER}, I've read that one of\n"
+	.string "SARAH: {PLAYER}, I've read that one of\n"
 	.string "the best ways to learn about Pokémon is\l"
 	.string "through battling.\p"
 	.string "Maybe we can plan to meet up and battle\n"
@@ -1063,7 +1063,7 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_14:
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_15:
 # 159 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "HOLLY: That's a wonderful idea, Sally!\n"
+	.string "HOLLY: That's a wonderful idea, Sarah!\n"
 	.string "Nothing like a little friendly\l"
 	.string "competition to keep you motivated.$"
 
@@ -1076,7 +1076,7 @@ ProdemiaCity_EventScript_ReceivePokedex_Text_16:
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_17:
 # 163 "data/maps/ProdemiaCity_Frlg/scripts.pory"
-	.string "SALLY: Sounds like a plan! Come to\n"
+	.string "SARAH: Sounds like a plan! Come to\n"
 	.string "Route 2 once you're ready, {PLAYER}!$"
 
 ProdemiaCity_EventScript_ReceivePokedex_Text_18:

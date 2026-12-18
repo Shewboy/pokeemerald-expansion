@@ -1,0 +1,49 @@
+mapscripts Route2_SJ_EastEntrance_Frlg_MapScripts {
+}
+
+script Route2_SJ_EastEntrance_Trigger_Top {
+    lockall
+    setvar(VAR_TEMP_1, 0)
+    goto(Route2_SJ_EastEntrance_EventScript_GuardThief)
+    end
+}
+
+script Route2_SJ_EastEntrance_Trigger_Mid {
+    lockall
+    setvar(VAR_TEMP_1, 1)
+    goto(Route2_SJ_EastEntrance_EventScript_GuardThief)
+    end
+}
+
+script Route2_SJ_EastEntrance_Trigger_Bottom {
+    lockall
+    setvar(VAR_TEMP_1, 2)
+    goto(Route2_SJ_EastEntrance_EventScript_GuardThief)
+    end
+}
+
+script Route2_SJ_EastEntrance_EventScript_GuardThief {
+    msgbox(format("Wait a sec!"))
+    closemessage
+    switch(var(VAR_TEMP_1)) {
+        case 0:
+            applymovement(LOCALID_PLAYER, moves(face_up))
+        case 1:
+            applymovement(LOCALID_PLAYER, moves(walk_up))
+        case 2:
+            applymovement(LOCALID_PLAYER, moves(walk_up * 2))
+    }
+    waitmovement
+    msgbox(format("Are you the kid who chased off that girl in the black hoodie?\pShe ran through here cussing up a storm! You must have really showed her!\pAnyway, she dropped this. I think you can put it to good use."))
+    giveitem(ITEM_TM46)
+    msgbox(format("Keep up the good work! Those Umbra Clan goons have been causing us headaches for the last few months."))
+    setvar(VAR_MAP_SCENE_ROUTE_2_GATE, 1)
+    releaseall
+}
+
+script Route2_SJ_EastEntrance_EventScript_Guard {
+    lock
+    faceplayer
+    msgbox(format("Route 2 is packed with kids, so I don't usually venture out that way."))
+    release
+}

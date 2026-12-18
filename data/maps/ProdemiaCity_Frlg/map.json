@@ -711,6 +711,20 @@
       "elevation": 0,
       "dest_map": "MAP_PRODEMIA_CITY_HOUSE4_FRLG",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 8,
+      "y": 21,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE2_SJ_EAST_ENTRANCE_FRLG",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 55,
+      "y": 21,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE6_SJ_WEST_ENTRANCE_FRLG",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [

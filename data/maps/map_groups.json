@@ -76,7 +76,9 @@
     "gMapGroup_IndoorSixIslandRoute_Frlg",
     "gMapGroup_IndoorSevenIslandRoute_Frlg",
     "gMapGroup_IndoorShaydwell_Frlg",
-    "gMapGroup_IndoorProdemia_Frlg"
+    "gMapGroup_IndoorProdemia_Frlg",
+    "gMapGroup_IndoorRoute2_SJ_Frlg",
+    "gMapGroup_IndoorRoute6_SJ_Frlg"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1194,5 +1196,11 @@
     "ProdemiaCity_ProdemiaUniversity_LectureHall2_Frlg",
     "ProdemiaCity_ProdemiaUniversity_Library_Frlg",
     "ProdemiaCity_ProdemiaUniversity_Lab_Frlg"
+  ],
+  "gMapGroup_IndoorRoute2_SJ_Frlg": [
+    "Route2_SJ_EastEntrance_Frlg"
+  ],
+  "gMapGroup_IndoorRoute6_SJ_Frlg": [
+    "Route6_SJ_WestEntrance_Frlg"
   ]
 }

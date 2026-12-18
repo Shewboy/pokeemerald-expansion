@@ -386,19 +386,19 @@ ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_2:
 ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_3:
 # 30 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall2_Frlg/scripts.pory"
 	.string "???: I don't think we've met. My name is\n"
-	.string "Sally! I'm the Professor's teaching\l"
+	.string "Sarah! I'm the Professor's teaching\l"
 	.string "assistant.$"
 
 ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_4:
 # 33 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall2_Frlg/scripts.pory"
-	.string "HOLLY: Sally has been a tremendous help\n"
-	.string "to me this semester.\p"
+	.string "HOLLY: Sarah has been a tremendous\n"
+	.string "help to me this semester.\p"
 	.string "Hard to believe that she's already\n"
 	.string "grading college papers at age 12!$"
 
 ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_5:
 # 35 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall2_Frlg/scripts.pory"
-	.string "SALLY: Oh, Professor, you're too kind!$"
+	.string "SARAH: Oh, Professor, you're too kind!$"
 
 ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_6:
 # 38 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall2_Frlg/scripts.pory"
@@ -409,7 +409,7 @@ ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_6:
 
 ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_7:
 # 39 "data/maps/ProdemiaCity_ProdemiaUniversity_LectureHall2_Frlg/scripts.pory"
-	.string "SALLY: A-Are you sure, Professor? With\n"
+	.string "SARAH: A-Are you sure, Professor? With\n"
 	.string "my wheelchair and all...$"
 
 ProdemiaUniversity_EventScript_ProfessorHollyIntro_Text_8:
