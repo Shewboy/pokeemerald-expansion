@@ -37,6 +37,13 @@
       "elevation": 3,
       "dest_map": "MAP_PRODEMIA_CITY_FRLG",
       "dest_warp_id": "9"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE2_SJ_FRLG",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [

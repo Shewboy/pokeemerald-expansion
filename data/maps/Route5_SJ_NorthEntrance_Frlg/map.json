@@ -45,7 +45,7 @@
       "x": 3,
       "y": 6,
       "elevation": 3,
-      "var": "VAR_MAP_SCENE_ROUTE5_ROUTE6_ROUTE7_ROUTE8_GATES",
+      "var": "VAR_MAP_SCENE_ROUTE_5_GATE",
       "var_value": "0",
       "script": "Route5_SJ_NorthEntrance_EventScript_GuardTrigger"
     },
@@ -54,7 +54,7 @@
       "x": 4,
       "y": 6,
       "elevation": 3,
-      "var": "VAR_MAP_SCENE_ROUTE5_ROUTE6_ROUTE7_ROUTE8_GATES",
+      "var": "VAR_MAP_SCENE_ROUTE_5_GATE",
       "var_value": "0",
       "script": "Route5_SJ_NorthEntrance_EventScript_GuardTrigger"
     },
@@ -63,7 +63,7 @@
       "x": 5,
       "y": 6,
       "elevation": 3,
-      "var": "VAR_MAP_SCENE_ROUTE5_ROUTE6_ROUTE7_ROUTE8_GATES",
+      "var": "VAR_MAP_SCENE_ROUTE_5_GATE",
       "var_value": "0",
       "script": "Route5_SJ_NorthEntrance_EventScript_GuardTrigger"
     }

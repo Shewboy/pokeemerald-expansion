@@ -1857,3 +1857,6 @@ Text_Yuck::
 
 	.include "data/maps/Route5_SJ_NorthEntrance_Frlg/scripts.inc"
 	.include "data/maps/Route5_SJ_NorthEntrance_Frlg/text.inc"
+
+	.include "data/maps/Route2_SJ_Frlg/scripts.inc"
+	.include "data/maps/Route2_SJ_Frlg/text.inc"
