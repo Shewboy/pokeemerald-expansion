@@ -1563,3 +1563,14 @@ const struct Tileset gTileset_ProdemiaCity =
     .metatileAttributes = gMetatileAttributes_ProdemiaCity,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Route2_SJ =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Route2_SJ,
+    .palettes = gTilesetPalettes_Route2_SJ,
+    .metatiles = gMetatiles_Route2_SJ,
+    .metatileAttributes = gMetatileAttributes_Route2_SJ,
+    .callback = NULL,
+};

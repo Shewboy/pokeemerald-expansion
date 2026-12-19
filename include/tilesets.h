@@ -62,5 +62,6 @@ extern const struct Tileset gTileset_SeaCottage;
 extern const struct Tileset gTileset_TrainerTower;
 extern const struct Tileset gTileset_ShaydwellTown;
 extern const struct Tileset gTileset_ProdemiaCity;
+extern const struct Tileset gTileset_Route2_SJ;
 
 #endif //GUARD_tilesets_H

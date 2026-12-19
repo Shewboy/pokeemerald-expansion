@@ -414,3 +414,6 @@ const u16 gMetatileAttributes_ShaydwellTown[] = INCBIN_U16("data/tilesets/second
 
 const u16 gMetatiles_ProdemiaCity[] = INCBIN_U16("data/tilesets/secondary/prodemia_city/metatiles.bin");
 const u16 gMetatileAttributes_ProdemiaCity[] = INCBIN_U16("data/tilesets/secondary/prodemia_city/metatile_attributes.bin");
+
+const u16 gMetatiles_Route2_SJ[] = INCBIN_U16("data/tilesets/secondary/route_2/metatiles.bin");
+const u16 gMetatileAttributes_Route2_SJ[] = INCBIN_U16("data/tilesets/secondary/route_2/metatile_attributes.bin");

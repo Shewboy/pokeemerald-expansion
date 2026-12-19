@@ -10601,7 +10601,7 @@
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General_Frlg",
-      "secondary_tileset": "gTileset_ViridianCity",
+      "secondary_tileset": "gTileset_Route2_SJ",
       "border_filepath": "data/layouts/Route2_SJ_Frlg/border.bin",
       "blockdata_filepath": "data/layouts/Route2_SJ_Frlg/map.bin"
     }
