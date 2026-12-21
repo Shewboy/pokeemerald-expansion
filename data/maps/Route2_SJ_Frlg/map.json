@@ -18,7 +18,7 @@
   "warp_events": [
     {
       "x": 81,
-      "y": 12,
+      "y": 16,
       "elevation": 0,
       "dest_map": "MAP_ROUTE2_SJ_EAST_ENTRANCE_FRLG",
       "dest_warp_id": "1"
